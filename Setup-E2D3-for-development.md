@@ -13,7 +13,7 @@ GitHub上には、e2d3とe2d3-contribという二つのレポジトリが公開�
 新しくチャートを追加したい場合は、e2d3-contribを触ることになります。
 
 * [e2d3](https://github.com/e2d3/e2d3) - E2D3のコアライブラリおよび簡易Webサーバプログラム
-* [e2d3-contrib](https://github.com/e2d3/e2d3-contrib) - 各種データ可視化。ここに新しくデータ可視化チャートが追加されると実際にExcel上にそれが表示されるようになります
+* [e2d3-contrib](https://github.com/e2d3/e2d3-contrib) - 各種データ可視化。ここに新しくデータ可視化テンプレートが追加されると実際にExcel上にそれが表示されるようになります
 
 
 #### E2D3チャート開発用サーバの取得
@@ -27,12 +27,17 @@ $ npm install -g e2d3
 正しくnode.jsの設定やPATHの設定が行われていれば、これで`e2d3`コマンドが実行出来るようになります。
 
 
-#### データ可視化チャートの取得と開発用サーバの実行
+#### データ可視化テンプレート群の取得と開発用サーバの実行
 
-まず、GitHubのe2d3-contribのcloneを行い、データ可視化プログラムを取得し、そのディレクトリの中で`e2d3`コマンドを実行します。
+まず、GitHubのe2d3-contribのcloneを行い、データ可視化テンプレート群を取得します。
 
 ```bash
 $ git clone https://github.com/e2d3/e2d3-contrib.git
+```
+
+さらに、そのディレクトリの中で`e2d3`コマンドを実行します。
+
+```bash
 $ cd e2d3-contrib
 $ e2d3
 [E2D3] Publish /Users/chimera/src/e2d3-contrib
@@ -43,4 +48,4 @@ $ e2d3
 
 上記のように実行すると、E2D3の開発用簡易Webサーバが立ち上がります。
 
-[http://localhost:8000/](http://localhost:8000/) にブラウザでアクセスすることで、e2d3-contribのディレクトリ内のチャート一覧が表示されるはずです。
+この状態で、[http://localhost:8000/](http://localhost:8000/) にブラウザでアクセスすることで、e2d3-contribのディレクトリ内のチャート一覧が表示されるはずです。
