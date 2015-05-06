@@ -1,3 +1,5 @@
+### [Home]()
+
 ### [Getting Started](Getting-Started)
 
 * [Debugging with Excel 2013](Debugging-with-Excel-2013)
