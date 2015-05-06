@@ -16,8 +16,11 @@ class ChartDataTable extends Array
   convertToNumber: () ->
 
   # ChartDataKeyValueListへの変換
-  toList: (head) ->
+  toList: (options) ->
 
   # ChartDataKeyValueMapへの変換
-  toMap: () ->
+  toMap: (options) ->
+
+  # ChartDataKeyValueNestedへの変換
+  toNested: (options) ->
 ```
