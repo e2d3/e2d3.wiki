@@ -1,4 +1,4 @@
-## Excel Onlineで動作を確認する
+### Excel Onlineで動作を確認する
 
 #### 1. E2D3の開発用Webサーバを立ち上げる
 
