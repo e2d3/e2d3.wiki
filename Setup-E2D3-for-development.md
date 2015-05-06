@@ -2,8 +2,8 @@
 
 ### 必要なもの
 
-* Excel 2013 or Excel Online - 開発はブラウザのみでも可能ですが、最終的な動作確認に必要です。Excel OnlineはMacOSX上のブラウザでも動作します。
-* [Node.js](http://nodejs.org/)
+* **Excel 2013 もしくは Excel Online** - 開発はブラウザのみでも可能ですが、最終的な動作確認に必要です。Excel OnlineはMacOSX上のブラウザでも動作します。
+* **[Node.js](http://nodejs.org/)**
 
 
 ### E2D3のプログラムの構成
