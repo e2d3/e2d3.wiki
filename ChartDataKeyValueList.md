@@ -15,6 +15,9 @@
 # ]
 ###
 class ChartDataKeyValueList extends Array
+  # 1行目のヘッダが格納された配列(上記で言うと、["a","b","c"])
+  header:
+
   # 格納されている全ての値を返す
   values: () ->
 ```
