@@ -5,5 +5,6 @@
 * [開発用E2D3のセットアップ](Setup-E2D3-for-development)
 * [ブラウザで開発する](Developing-with-web-browser)
 * [データ可視化テンプレートの構成](Structure-of-data-visualization-template)
+* [新しくテンプレートを追加する](Adding-your-template)
 * [Excel 2013 でのデバッグ](Debugging-with-Excel-2013)
 * [Excel Online でのデバッグ](Debugging-with-Excel-Online)
