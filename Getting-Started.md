@@ -1,61 +1,50 @@
-以下は、E2D3のチャートを新しく追加開発する場合の開発環境のセットアップ方法について説明します。開発者以外が使用する場合はExcelのOffice Storeからインストールしてください。
+以下は、E2D3のチャートを新しく追加開発する場合の開発環境のセットアップ方法について説明します。
+
+**チャート開発者以外が使用する場合はExcelのOffice StoreからE2D3を検索してインストールしてください。**
 
 
 ## 必要なもの
 
-* Excel 2013 - 開発時はブラウザでも可能ですが、最終的な動作確認に必要です
+* Excel 2013 or Excel Online - 開発はブラウザのみでも可能ですが、最終的な動作確認に必要です。Excel OnlineはMacOSX上のブラウザでも動作します。
 * [Node.js](http://nodejs.org/)
 
 
-## ソースコードの取得
+## E2D3のプログラムの構成
 
-Githubからe2d3/e2d3をcloneします。e2d3はe2d3/e2d3-contribをサブモジュールとして参照しているので、--recursiveオプションでそれもcloneしてきます。以下でcloneしているURLは読み取り専用です。
+GitHub上には、e2d3とe2d3-contribという二つのレポジトリが公開されています。
 
-```bash
-$ git clone https://github.com/e2d3/e2d3.git --recursive
-```
+新しくチャートを追加したい場合は、e2d3-contribを触ることになります。
 
-E2D3のgithubレポジトリへのコミット権限を持っている場合は、originのURLを変更します。
-
-```bash
-
-$ cd e2d3
-$ git remote set-url origin git@github.com:e2d3/e2d3.git
-$ git pull -u origin master
-$ cd contrib
-$ git remote set-url origin git@github.com:e2d3/e2d3-contrib.git
-$ git pull -u origin master
-```
+* [e2d3](https://github.com/e2d3/e2d3) - E2D3のコアライブラリおよび簡易Webサーバプログラム
+* [e2d3-contrib](https://github.com/e2d3/e2d3-contrib) - 各種データ可視化。ここに新しくデータ可視化チャートが追加されると実際にExcel上にそれが表示されるようになります
 
 
-## 依存ライブラリのインストール
+## E2D3チャート開発用サーバの取得
 
-参照しているライブラリをインストールします。
+E2D3でチャートを簡単に開発するために利用できる、簡易WebサーバとE2D3の各種ライブラリを含めたnpmモジュールが公開されています。下記コマンドを実行してインストールしてください。
 
 ```bash
-$ npm install
+$ npm install -g e2d3
 ```
 
-コマンドを実行すると、`npm`を使ってビルド時の依存ライブラリ、および、`bower`を使ってフロントエンドの依存ライブラリが取得されます。
-
-`node_modules`と`bower_components`のディレクトリが出来ていれば成功です。
+正しくnode.jsの設定やPATHの設定が行われていれば、これで`e2d3`コマンドが実行出来るようになります。
 
 
-## 開発用の簡易サーバを立ち上げる
+## データ可視化チャートの取得と開発用サーバの実行
 
-チャートを開発する際に使用する事の出来るローカルの簡易サーバを立ち上げます。`npm start`を実行すると、各種ビルドが走り立ち上がるようになっています。
+まず、GitHubのe2d3-contribのcloneを行い、データ可視化プログラムを取得し、そのディレクトリの中で`e2d3`コマンドを実行します。
 
 ```bash
-$ npm start
-
-> e2d3@0.3.0 start /Users/.../src/e2d3
-> gulp run
-
-[12:18:27] Requiring external module coffee-script/register
-[12:18:28] Using gulpfile ~/src/e2d3/gulpfile.coffee
-...
-[12:18:29] Webserver started at http://0.0.0.0:8000
+$ git clone https://github.com/e2d3/e2d3-contrib.git
+$ cd e2d3-contrib
+$ e2d3
+[E2D3] Publish /Users/chimera/src/e2d3-contrib
+[E2D3] LiveReload server started at lr://0.0.0.0:35730
+[E2D3] Webserver started at http://0.0.0.0:8000
+[E2D3] Webserver(SSL) started at https://0.0.0.0:8443
 ```
+
+上記のように実行すると、E2D3の開発用簡易Webサーバが立ち上がります。
 
 
 ## ブラウザで開発する
