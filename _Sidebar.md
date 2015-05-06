@@ -4,6 +4,7 @@
 
 * [Setup E2D3 for development](Setup-E2D3-for-development)
 * [Developing with web browser](Developing-with-web-browser)
+* [Structure of visualizing template](Structure-of-visualizing-template)
 * [Debugging with Excel 2013](Debugging-with-Excel-2013)
 * [Debugging with Excel Online](Debugging-with-Excel-Online)
 
