@@ -1,7 +1,7 @@
 <p align="center"><img src="wiki/images/e2d3.png" width="500" /></p>
 
 
-## Let's try E2D3
+## Let's try E2D3!
 
 とりあえず、どんなものか触ってみてください。
 
