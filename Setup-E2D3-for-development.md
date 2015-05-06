@@ -12,8 +12,8 @@ GitHub上には、e2d3とe2d3-contribという二つのレポジトリが公開�
 
 新しくテンプレートを追加したい場合は、原則的にe2d3-contribを触ることになります。
 
-* [e2d3](https://github.com/e2d3/e2d3) - E2D3のコアライブラリおよび簡易Webサーバプログラム
-* [e2d3-contrib](https://github.com/e2d3/e2d3-contrib) - 各種データ可視化。ここに新しくデータ可視化テンプレートが追加されると実際にExcel上にそれが表示されるようになります
+* **[e2d3](https://github.com/e2d3/e2d3)** - E2D3のコアライブラリおよび簡易Webサーバプログラム
+* **[e2d3-contrib](https://github.com/e2d3/e2d3-contrib)** - 各種データ可視化。ここに新しくデータ可視化テンプレートが追加されると実際にExcel上にそれが表示されるようになります
 
 
 #### E2D3テンプレート開発用サーバの取得
