@@ -3,6 +3,7 @@
 ### [Getting Started](Getting-Started)
 
 * [Setup E2D3 for development](Setup-E2D3-for-development)
+* [Developing with web browser](Developing-with-web-browser)
 * [Debugging with Excel 2013](Debugging-with-Excel-2013)
 * [Debugging with Excel Online](Debugging-with-Excel-Online)
 
