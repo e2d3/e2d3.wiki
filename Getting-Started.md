@@ -49,35 +49,29 @@ $ e2d3
 
 ## ブラウザで開発する
 
-簡易サーバを立ち上げた後、 [http://localhost:8000/index.html](http://localhost:8000/index.html) にアクセスするといくつかチャートが表示されると思います。これらは`contrib`ディレクトリの内容を表示したものになっています。
+簡易サーバを立ち上げた後、 [http://localhost:8000/](http://localhost:8000/) にアクセスすると、Excel上のE2D3プログラムと同じように、いくつかチャートが表示されると思います。これらはcloneしてきた`e2d3-contrib`ディレクトリの内容を表示したものになっています。
 
-簡易サーバではブラウザのLive Reload機能が有効になっており、この状態でファイルを変更すると自動的にビルドが走りブラウザが更新されます。
+簡易サーバではブラウザのLive Reload機能が有効になっており、この状態でファイルを変更すると自動的にブラウザが更新されるようになっています。
 
-例えばブラウザで"Simple Bar Chart"のチャートにアクセスしたあと、エディタで`contrib/barchart-javascript/main.js`を開き、4行目の
+例えばブラウザで"Simple Bar Chart"のチャートにアクセスして表示させている状態で、エディタで`barchart-javascript/main.js`を開き、13行目あたりの
 
 ```javascript
-var height = 300;
+var color = d3.scale.category10();
 ```
 
 を
 
 ```javascript
-var height = 100;
+var color = d3.scale.category20c();
 ```
 
-に変更してください。ファイルを保存すると、開いているブラウザが勝手に更新されチャートの縦幅が縮んでいるのがわかると思います。
+に変更してください。ファイルを保存すると、開いているブラウザが勝手に更新されチャートの色が変わっているのがわかると思います。
 
 普段はこの状態で開発すると良いと思います。
 
 
-## Excel2013で開発・確認する
+## Excel2013もしくはExcel Onlineで動作を確認する
 
-下記の記事を参考にマニフェストファイル [e2d3.xml](https://github.com/e2d3/e2d3/blob/master/e2d3.xml) を共有フォルダにおき、Excel2013に登録してください。
+### Excel2013で動作を確認する
 
-* [JavaScriptで誰でも簡単に作って稼げる「Office用アプリ」とは？](http://www.atmarkit.co.jp/ait/articles/1301/25/news063_3.html)
-
-Excel2013からローカルのマニフェストファイルは参照できないようです。かならず共有フォルダを使用してください。
-
-もし、MacやLinux等別マシンでHTTPサーバを動かしている場合は、マニフェストのSourceLocationのURLを変更してください。
-
-このマニフェストを使用して、Visual Studio上から実行することも出来ます。Excelで実行したときにJavascriptのステップ実行等が出来るのでVisual Studioがあると便利ですが、チャートを作るだけであれば、Internet Explorer上でステップ実行しても良いと思います。
+### Excel Onlineで動作を確認する
