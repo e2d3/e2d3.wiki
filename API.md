@@ -1,5 +1,11 @@
 以下では、チャートを作る際のAPIについて説明します。
 
+* [ChartDataTable](ChartDataTalbe)
+* [ChartDataKeyValueList](ChartDataKeyValueList)
+* [ChartDataKeyValueMap](ChartDataKeyValueMap)
+* [ChartDataKeyValueNested](ChartDataKeyValueNested)
+
+
 ## はじめに
 
 E2D3は、RequireJSを導入し、モジュールのカプセル化と依存関係の解決を行っています。
