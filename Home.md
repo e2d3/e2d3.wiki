@@ -1,4 +1,4 @@
-[[images/e2d3.png|width=256px|align=center]]
+<p align="center"><img src="images/e2d3.png" width="300" /></p>
 
 ## What is E2D3?
 プレゼンテーションをもっと面白く！
