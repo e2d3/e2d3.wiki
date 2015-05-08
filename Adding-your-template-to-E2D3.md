@@ -46,7 +46,7 @@ cloneしたe2d3-contribディレクトリ移動し、新しい作業用ブラン
 
 #### 4. 新しい可視化テンプレートを作成する
 
-```
+```bash
 $ cp -r barchart-javascript piechart-javascript
 $ e2d3
 ```
@@ -58,7 +58,7 @@ $ e2d3
 
 #### 5. コミットしてプッシュする
 
-```
+```bash
 # gitに新しく追加したファイルを通知する
 $ git add piechart-javascript
 
