@@ -5,7 +5,7 @@
 
 とりあえず、どんなものか触ってみてください。
 
-Excel 2013 もしくは Excel Online (MacOSXでも使えます！) 上で、Officeストア(挿入 -> アプリ もしくは 挿入 -> Officeストア)という機能を呼び出してE2D3をExcelシート上に挿入すると使えます。
+Excel 2013 もしくは Excel Online (MacOSXでも使えます！) 上で、Officeストア(挿入 -> アプリ もしくは 挿入 -> Officeストア)という機能を呼び出して、「E2D3」という名前で検索しExcelシート上に挿入してみてください。
 
 
 ## What is E2D3?
