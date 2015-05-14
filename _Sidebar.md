@@ -1,4 +1,4 @@
-### [Home](Home)
+### [ホーム/Home](Home)
 
 ### [開始する/Getting Started](Getting-Started)
 * [E2D3開発環境を整える/Setup E2D3 for development](Setup-E2D3-for-development)
