@@ -10,7 +10,7 @@
 
 ### [How it Works](How-it-Works_en)
 
-### [API](API)
+### [API](API_en)
 * [ChartDataTable](ChartDataTable_en)
 * [ChartDataKeyValueList](ChartDataKeyValueList_en)
 * [ChartDataKeyValueMap](ChartDataKeyValueMap_en)
@@ -30,7 +30,7 @@
 
 ### [どのように動くか/How it Works](How-it-Works_jp)
 
-### [API](API)
+### [API](API_jp)
 * [グラフのデータテーブル/ChartDataTable](ChartDataTable_jp)
 * [グラフのデータキーバリュー一覧/ChartDataKeyValueList](ChartDataKeyValueList_jp)
 * [グラフのデータキーバリューマップ/ChartDataKeyValueMap](ChartDataKeyValueMap_jp)
