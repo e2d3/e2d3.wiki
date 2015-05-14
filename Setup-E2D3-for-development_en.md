@@ -18,24 +18,25 @@ When you add a new chart template to E2D3, you develop on "e2d3-contrib".
 
 #### Getting the server for developing a chart template
 
-E2D3でデータ可視化テンプレートを簡単に開発するために利用できる、簡易WebサーバとE2D3の各種ライブラリを含めたnpmモジュールが公開されています。下記コマンドを実行してインストールしてください。
+
+The npm module is published which contains simple web server and libraries. By using this you can develop a chart easily. Please install it by execute the command below.
 
 ```bash
 $ npm install -g e2d3
 ```
 
-正しくnode.jsの設定やPATHの設定が行われていれば、これで`e2d3`コマンドが実行出来るようになります。
+Then you can use E2D3 commands, if your node.js and PATH works are set well.
 
 
-#### データ可視化テンプレート群の取得と開発用サーバの実行
+#### How to get a templates of chart, and executing a server for development
 
-まず、GitHubのe2d3-contribのcloneを行い、データ可視化テンプレート群を取得します。
+Firstly, clone the "e2d3-contrib" on GitHub and get templates of data visualization. 
 
 ```bash
 $ git clone https://github.com/e2d3/e2d3-contrib.git
 ```
 
-さらに、そのディレクトリの中で`e2d3`コマンドを実行します。
+And then, execute "E2D3" command in the directly. 
 
 ```bash
 $ cd e2d3-contrib
@@ -46,6 +47,6 @@ $ e2d3
 [E2D3] Webserver(SSL) started at https://0.0.0.0:8443
 ```
 
-上記のように実行すると、E2D3の開発用簡易Webサーバが立ち上がります。
+When you execute above, the web server for development turns on. 
 
-この状態で、[http://localhost:8000/](http://localhost:8000/) にブラウザでアクセスすることで、e2d3-contribのディレクトリ内のテンプレート一覧が表示されるはずです。
+In this situation, acesss [http://localhost:8000/](http://localhost:8000/) by your browser, the templates are displayed in the directory of "e2d3-contrib". 
