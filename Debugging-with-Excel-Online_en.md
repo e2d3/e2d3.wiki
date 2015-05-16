@@ -1,23 +1,28 @@
 ### Excel Onlineで動作を確認する
-### Confirming on Excel Online
+### Confirming whether your template works correctly on Excel Online
 
 #### 1. E2D3の開発用Webサーバを立ち上げる
+#### 1. Launching a Web server for E2D3 development.
 
 `e2d3`コマンドを叩いて、Webサーバを起動させます。その際に
+Start a Web server by inputting 'e2d3' command.
 
 ```bash
 [E2D3] Webserver(SSL) started at https://0.0.0.0:8443
 ```
 
 という表示が出ていれば、Excel側からローカルのテンプレートを参照する準備が整っています。
-
+will be displayed when Excel is ready to refer to templates in local disks.
 
 #### 2. SSLの証明書の使用を許可する
+#### 2. Allowing to use SSL certification
 
 Excel Onlineでのデバッグに使用するブラウザで、[https://localhost:8443](https://localhost:8443)に一度アクセスし証明書の使用許可を行ってください。
 
 例えばChromeだと、詳細設定のリンクをクリックした後、一番下に表示されるlocalhostにアクセスするというリンクをクリックしてください。
+Access to [https://localhost:8443](https://localhost:8443) and accept to use SSL certification on a browser that you use for debugging Excel Online.
 
+For example, on Google Chrome, click a link
 
 #### 3. Excel Online上でE2D3を起動する
 
