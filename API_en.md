@@ -1,4 +1,4 @@
-以下では、E2D3のAPIについて説明します。
+This chapter and below ones tell you about E2D3 API.
 
 * [ChartDataTable](ChartDataTable_en)
 * [ChartDataKeyValueList](ChartDataKeyValueList_en)
