@@ -40,10 +40,10 @@ Click E2D3 desktop once, and click Ctrl key five times.
 A link, "Go into delegate mode", will be appear on the right top.
 
 リンクをクリックすると、ページが遷移し、ローカルで起動しているE2D3開発Webサーバのアクセスログが流れます。
-Click the link to transit pages and access log of ***web server that you are using for E2D3 development.
+Click the link to transit pages and access log of ***web server that you are using for E2D3 development will be shown.
 
 これでローカルで開発しているテンプレートを参照することが出来るようになったので、作成したテンプレートのページに飛びデバッグを行ってください。
-Now templates developed in *local server is ready and you can open it on *your web browser to debug.
+Now templates developed in *local server is ready *to load and you can open it on *your web browser to debug.
 
 ソースコードを変更するとLiveReloadの機能が走るので、画面が自動更新されるはずです。
 Change a source code to run "LiveReload" function and *page will be renewed automatically.
