@@ -33,19 +33,29 @@ A link, "Go into delegate mode", will be appear on the right top.
 <p align="center"><img src="images/delegate.jpg" width="600" /></p>
 
 このリンクをクリックすると、セキュリティ警告のダイアログが出るので"はい(Y)"を選択してください。localhostへHTTPS接続をする際に自己署名証明書を利用しているため出る警告です。
-Click the link to transit pages and access log of ***web server that you are using for E2D3 development.
+Click the link and select "Yes (Y)" on Security warning. Warning appears because *Self Signature Certification is applied to *allow HTTP access to local host.
 
 <p align="center"><img src="images/security.png" width="400" /></p>
 
 警告画面を抜けると、ローカルで起動しているE2D3開発Webサーバのアクセスログが流れます。
+After the warning, access log of ***web server that you are using for E2D3 development will be shown.
+
 
 これでローカルで開発しているテンプレートを参照することが出来るようになったので、作成したテンプレートのページに飛びデバッグを行ってください。
+Now templates developed in *local server is ready *to load and you can open it on *your web browser to debug.
 
 Excel 2013でLiveReload機能を有効にするには、下記手順でインターネットオプションを変更する必要があります。
+You can activate LiveReload function on Excel 2013 with altering Internet Options as followings;
 
 1. インターネットオプションを開く
+1. Open Internet Option
+
 2. セキュリティタブを開く
+2. Open Security tab
+
 3. ローカル イントラネットを選択
+3. Select Local Intranet
+
 4. 「サイト」ボタンを押す
 5. 全てのチェックボックスを外す
 
