@@ -57,6 +57,10 @@ You can activate LiveReload function on Excel 2013 with altering Internet Option
 3. Select Local Intranet
 
 4. 「サイト」ボタンを押す
+4. Click "*Site" button
 5. 全てのチェックボックスを外す
+5. Uncheck all check boxes
 
 この設定をした後、Excelを立ち上げ直して、ローカルのテンプレートを参照すると、エディタで保存する毎にリロードされるようになります。
+
+After completing the settings as above and reboot Excel, you can refer to a template in local server and template will be reloaded whenever it is saved * on Editor.
