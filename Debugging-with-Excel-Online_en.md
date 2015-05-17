@@ -28,6 +28,7 @@ For example, on Google Chrome, click a link***************
 #### 3. Launching E2D3 on Excel Online
 
 通常通り、Excel Online上でE2D3を挿入してください(挿入->Office用アプリ->ストアで"E2D3"を検索)。
+
 *Insert E2D3 on Excel (Insert -> Office *Applications -> search "E2D3" from Store).
 
 #### 4. ローカルサーバを参照するようにする
