@@ -1,30 +1,39 @@
 ### Excel2013で動作を確認する
+### Confirming whether your template works correctly on Excel2013
 
 #### 1. E2D3の開発用Webサーバを立ち上げる
+#### 1. Launching a Web server for E2D3 development.
 
 `e2d3`コマンドを叩いて、Webサーバを起動させます。その際に
+Start a Web server by inputting 'e2d3' command.
 
 ```bash
 [E2D3] Webserver(SSL) started at https://0.0.0.0:8443
 ```
 
 という表示が出ていれば、Excel側からローカルのテンプレートを参照する準備が整っています。
-
+will be displayed when Excel is ready to refer to templates in a *local server.
 
 #### 2. Excel上でE2D3を起動する
+#### 2. Launching E2D3 on Excel
 
 通常通り、Excel上でE2D3を挿入してください(挿入->アプリ->ストアで"E2D3"を検索)。
-
+*Insert E2D3 on Excel (Insert -> Office *Applications -> search "E2D3" from Store).
 
 #### 3. ローカルサーバを参照するようにする
+#### 3. 4. Referring to a Local server
 
 一度E2D3の画面をクリックした後、Ctrlキーを5回連続で入力してください。
+Click E2D3 desktop once, and click Ctrl key five times.
 
 すると、右上に"Go into delegate mode"というリンクが表示されます。
+A link, "Go into delegate mode", will be appear on the right top.
+
 
 <p align="center"><img src="images/delegate.jpg" width="600" /></p>
 
 このリンクをクリックすると、セキュリティ警告のダイアログが出るので"はい(Y)"を選択してください。localhostへHTTPS接続をする際に自己署名証明書を利用しているため出る警告です。
+Click the link to transit pages and access log of ***web server that you are using for E2D3 development.
 
 <p align="center"><img src="images/security.png" width="400" /></p>
 
