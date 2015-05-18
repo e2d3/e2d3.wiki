@@ -1,24 +1,24 @@
 ### [Home](Home_en)
 
-### [Getting Started](Getting-Started_en)
-* [Setup E2D3 for development](Setup-E2D3-for-development_en)
-* [Developing with web browser](Developing-with-web-browser_en)
-* [Structure of data visualization template](Structure-of-data-visualization-template_en)
-* [Adding your template to E2D3](Adding-your-template-to-E2D3_en)
-* [Debugging with Excel 2013](Debugging-with-Excel-2013_en)
-* [Debugging with Excel Online](Debugging-with-Excel-Online_en)
+### [Getting Started](Getting-Started)
+* [Setup E2D3 for development](Setup-E2D3-for-development)
+* [Developing with web browser](Developing-with-web-browser)
+* [Structure of data visualization template](Structure-of-data-visualization-template)
+* [Adding your template to E2D3](Adding-your-template-to-E2D3)
+* [Debugging with Excel 2013](Debugging-with-Excel-2013)
+* [Debugging with Excel Online](Debugging-with-Excel-Online)
 
-### [How it Works](How-it-Works_en)
+### [How it Works](How-it-Works)
 
 ### [API](API_en)
-* [ChartDataTable](ChartDataTable_en)
-* [ChartDataKeyValueList](ChartDataKeyValueList_en)
-* [ChartDataKeyValueMap](ChartDataKeyValueMap_en)
-* [ChartDataKeyValueNested](ChartDataKeyValueNested_en)
+* [ChartDataTable](ChartDataTable)
+* [ChartDataKeyValueList](ChartDataKeyValueList)
+* [ChartDataKeyValueMap](ChartDataKeyValueMap)
+* [ChartDataKeyValueNested](ChartDataKeyValueNested)
 
 ======================
 
-### [ホーム/Home](Home)
+### [ホーム/Home](Home_ja)
 
 ### [開始する/Getting Started](Getting-Started_jp)
 * [E2D3開発環境を整える/Setup E2D3 for development](Setup-E2D3-for-development_jp)
