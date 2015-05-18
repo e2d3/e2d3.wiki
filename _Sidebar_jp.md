@@ -8,8 +8,6 @@
 * [Debugging with Excel 2013](Debugging-with-Excel-2013)
 * [Debugging with Excel Online](Debugging-with-Excel-Online)
 
-### [How it Works](How-it-Works)
-
 ### [API](API_en)
 * [ChartDataTable](ChartDataTable)
 * [ChartDataKeyValueList](ChartDataKeyValueList)
@@ -27,11 +25,3 @@
 * [自作のテンプレートをE2D3に追加する/Adding your template to E2D3](Adding-your-template-to-E2D3_ja)
 * [デバッグをExcel2013で行う/Debugging with Excel 2013](Debugging-with-Excel-2013_ja)
 * [デバッグをExcel Onlineで行う/Debugging with Excel Online](Debugging-with-Excel-Online_ja)
-
-### [どのように動くか/How it Works](How-it-Works_ja)
-
-### [API](API_ja)
-* [ChartDataTable](ChartDataTable_ja)
-* [ChartDataKeyValueList](ChartDataKeyValueList_ja)
-* [ChartDataKeyValueMap](ChartDataKeyValueMap_ja)
-* [ChartDataKeyValueNested](ChartDataKeyValueNested_ja)
