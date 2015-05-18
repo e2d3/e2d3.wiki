@@ -1,4 +1,4 @@
-### [Home](Home_en)
+### [Home](Home)
 
 ### [Getting Started](Getting-Started)
 * [Setup E2D3 for development](Setup-E2D3-for-development)
