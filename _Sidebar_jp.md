@@ -20,21 +20,18 @@
 
 ### [ホーム/Home](Home_ja)
 
-### [開始する/Getting Started](Getting-Started_jp)
-* [E2D3開発環境を整える/Setup E2D3 for development](Setup-E2D3-for-development_jp)
-* [ブラウザで開発する/Developing with web browser](Developing-with-web-browser_jp)
-* [データ可視化テンプレートの構造/Structure of data visualization template](Structure-of-data-visualization-template_jp)
-* [自作のテンプレートをE2D3に追加する/Adding your template to E2D3](Adding-your-template-to-E2D3_jp)
-* [デバッグをExcel2013で行う/Debugging with Excel 2013](Debugging-with-Excel-2013_jp)
-* [デバッグをExcel Onlineで行う/Debugging with Excel Online](Debugging-with-Excel-Online_jp)
+### [開始する/Getting Started](Getting-Started_ja)
+* [E2D3開発環境を整える/Setup E2D3 for development](Setup-E2D3-for-development_ja)
+* [ブラウザで開発する/Developing with web browser](Developing-with-web-browser_ja)
+* [データ可視化テンプレートの構造/Structure of data visualization template](Structure-of-data-visualization-template_ja)
+* [自作のテンプレートをE2D3に追加する/Adding your template to E2D3](Adding-your-template-to-E2D3_ja)
+* [デバッグをExcel2013で行う/Debugging with Excel 2013](Debugging-with-Excel-2013_ja)
+* [デバッグをExcel Onlineで行う/Debugging with Excel Online](Debugging-with-Excel-Online_ja)
 
-### [どのように動くか/How it Works](How-it-Works_jp)
+### [どのように動くか/How it Works](How-it-Works_ja)
 
-### [API](API_jp)
-* [グラフのデータテーブル/ChartDataTable](ChartDataTable_jp)
-* [グラフのデータキーバリュー一覧/ChartDataKeyValueList](ChartDataKeyValueList_jp)
-* [グラフのデータキーバリューマップ/ChartDataKeyValueMap](ChartDataKeyValueMap_jp)
-* [グラフのデータキーバリューのネスト/ChartDataKeyValueNested](ChartDataKeyValueNested_jp)
-
-
-
+### [API](API_ja)
+* [ChartDataTable](ChartDataTable_ja)
+* [ChartDataKeyValueList](ChartDataKeyValueList_ja)
+* [ChartDataKeyValueMap](ChartDataKeyValueMap_ja)
+* [ChartDataKeyValueNested](ChartDataKeyValueNested_ja)
