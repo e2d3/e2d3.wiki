@@ -8,7 +8,7 @@
 * ~~[Debugging with Excel 2013](Debugging-with-Excel-2013)~~
 * [Debugging with Excel Online](Debugging-with-Excel-Online)
 
-### [API](API_en)
+### [API](API)
 * [ChartDataTable](ChartDataTable)
 * [ChartDataKeyValueList](ChartDataKeyValueList)
 * [ChartDataKeyValueMap](ChartDataKeyValueMap)
