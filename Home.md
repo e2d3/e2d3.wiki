@@ -1,4 +1,4 @@
-<p align="center"><img src="images/e2d3.png" width="500" /></p>
+<p align="center"><img src="wiki/images/e2d3.png" width="500" /></p>
 
 
 
