@@ -2,7 +2,7 @@
 
 #### Things you need
 
-* **Excel 2013 or Excel Online** - You can develop by onky using browser. But you have to have it when you check whether the chart work well at last. Excel online works on a browther of Mac OS X.
+* **Excel 2013 or Excel Online** - You can develop by only using browser. But you have to have it when you check whether the chart work well at last. Excel online works on a browther of Mac OS X.
 * **[Node.js 0.12.x](http://nodejs.org/)**
 
 
