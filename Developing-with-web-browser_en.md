@@ -19,6 +19,7 @@ to
 
 ```javascript
 var color = d3.scale.category20c();
+```
 
 on line 13. When you save the file, the browser will be updated and the color of the chart will change.
 
