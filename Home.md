@@ -20,11 +20,15 @@ There are a lot of cool and interactive data visualization which works on the br
 But if you try to visualize the data that you have, it does not go so easily.It is almost impossible for those who cannot program. 
 
 At that time let's use the E2D3. 
+
 With E2D3 you can transfer the summarized data on Excel easily to data visualization templates which made by other programmers. 
 
 We are still developing now, but we are developing with the aim of realization of the following content. 
+
 ・Use of interactive data visualization in presentation. 
+
 ・The notice from the data visualization in the data analysis. 
+
 ・Share visualized data with the SNS such as Facebook or Twitter. 
 
 
