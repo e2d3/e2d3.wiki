@@ -4,34 +4,34 @@
 
 
 ## Let's try E2D3!
-Please just try and touch it.
+Anyway just try this. 
 
-Excel 2013 or ( it ! You can use even Mac OS X) Excel Online on in , Office Store ( Insert - > app or Insert -> Office store) by calling the function of , search by name " E2D3 " is inserted into the Excel sheet please look .
+E2D3 is a free add_in application for Excel 2013 and Excel Online (also compatible for MacOS X). 
 
+You can get E2D3 at Office store. 
+To access the Office store through Excel, click the INSERT tab on the MENU Bar.
+Press the Application and Office store button on the emerging drop-down window. 
+Please search for the keyword E2D3 on Office store and insert E2D3 to Excel sheet. 
 
 
 ## What is E2D3?
-E2D3 is a project called Let's share the available data visualization templates on Excel.
+And also E2D3 is the name of the project which trying to share the data visualization templates that can be used on Excel. 
+There are a lot of cool and interactive data visualization which works on the browser. 
+But if you try to visualize the data that you have, it does not go so easily.It is almost impossible for those who cannot program. 
 
-World to You can see a lot of cool data visualization and interactive that runs on a browser.
+At that time let's use the E2D3. 
+With E2D3 you can transfer the summarized data on Excel easily to data visualization templates which made by other programmers. 
 
-However, it does not go so easily, even going to try to apply it to the data that I have. In particular, I think the program may be considered to be almost impossible for a human to not write.
-
-E2D3 is, to the programmer made me data visualization template, simply by pouring the data from Excel, is a product that can benefit from the data visualization.
-
-Although now it is still developing,
-
-* Use the interactive data visualization in the presentation
-* Performs data visualization for data analysis --- you can get new findings you didn't know.
-* The data that I've got to data visualization, to share on Facebook or Twitter
-
-It aims and so on.
+We are still developing now, but we are developing with the aim of realization of the following content. 
+・Use of interactive data visualization in presentation. 
+・The notice from the data visualization in the data analysis. 
+・Share visualized data with the SNS such as Facebook or Twitter. 
 
 
 
 ## What can E2D3 do?
-Not only data visualization , can be anything if that move on the browser (IE11 or more ? ) .
-
-Named D3 is attached , but it is not necessary to use the D3.js, and then you can also be a 3D representation in three.js, moves Even React.js.
-
-Since Javascript is moving , without being bound to data visualization , it might be a good even try to let the game use it or try to display the results by the machine learning , a map written in Excel on the browser .
+Not only data visualization, E2D3 can do anything which works on the browser. 
+The name of E2D3 contains the word D3, but you do not need to use the D3.js. 
+It is possible to make the 3D representation in three.js. You can use even React.js. 
+Please do not stick only to data visualization. 
+It is possible to display the results by machine learning on a browser and also possible to create a game with a map written in Excel.
