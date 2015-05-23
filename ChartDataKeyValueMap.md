@@ -1,14 +1,14 @@
 ### ChartDataKeyValueMap
 ```coffee
 ###
-# 行毎のヘッダと値のマップ
+# header each row and value map
 #
-# 元データ:
+# original data:
 # _,a,b,c
 # x,1,2,3
 # y,4,5,6
 #
-# このクラスのインスタンス:
+# instance of this class:
 # {
 #   x: { a:1, b:2, c:3 },
 #   y: { a:4, b:5, c:6 }
