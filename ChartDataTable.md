@@ -1,26 +1,26 @@
 ### ChartDataTable
 ```coffee
 ###
-# 単純な2次元配列
+# Simple 2D-array
 #
-# Excelやdata.{csv,tsv}から読み込まれた時点では、全て文字列として格納されている
+# At the time of having loading Excel or data.csv{csv, tsv}, it is contained all as string.
 ###
 class ChartDataTable extends Array
-  # 行列の入れ替え
+  # transpose matrix
   transpose: () ->
 
-  # 格納されている全ての値を返す
+  # return all contained values
   values: () ->
 
-  # 格納されている文字列を全て数値(Number)に変換
+  # convert all contained string to Number
   convertToNumber: () ->
 
-  # ChartDataKeyValueListへの変換
+  # convert to ChartDataKeyValueList
   toList: (options) ->
 
-  # ChartDataKeyValueMapへの変換
+  # convert to ChartDataKeyValueMap
   toMap: (options) ->
 
-  # ChartDataKeyValueNestedへの変換
+  # convert to ChartDataKeyValueNested
   toNested: (options) ->
 ```
