@@ -1,23 +1,26 @@
-### ブラウザで開発する
+Developing with a web browser
+====
 
-データ可視化テンプレートの作成は、いきなりExcel上で開発するのではなく、Chrome等のブラウザ上で開発を行い、ある程度形が出来てからExcel上で確認をするのが効率が良いです。
+## Developing with a web browser
 
-簡易サーバを立ち上げた後、 [http://localhost:8000/](http://localhost:8000/) にアクセスすると、Excel上のE2D3プログラムと同じように、いくつかチャートが表示されると思います。これらはcloneしてきた`e2d3-contrib`ディレクトリの内容を表示したものになっています。
+Developing with a web browser and then checking on Excel is a better way than developing on Excel from the first.
 
-簡易サーバではブラウザのLiveReload機能が有効になっており、この状態でファイルを変更すると自動的にブラウザが更新されるようになっています。
+After launching a development server, you can see some charts when you access [http://localhost:8000/](http://localhost:8000/) just like E2D3 on Excel. These are showing the contents of `e2d3-contrib` directory which you cloned.
 
-例えばブラウザで"Simple Bar Chart"のテンプレートにアクセスして表示させている状態で、エディタで`barchart-javascript/main.js`を開き、13行目あたりの
+On the development server, Live Load function of a browser is on, so the browser will be updated when you update a file.
+
+For example, open `barchart-javascript/main.js` with an edittor accessing  "Simple Bar Chart" template on the browser and then change 
 
 ```javascript
 var color = d3.scale.category10();
 ```
 
-を
+to
 
 ```javascript
 var color = d3.scale.category20c();
 ```
 
-に変更してください。ファイルを保存すると、開いているブラウザが勝手に更新されチャートの色が変わっているのがわかると思います。
+on line 13. When you save the file, the browser will be updated and the color of the chart will change.
 
-普段はこの状態で開発すると良いです。
+Usually, this is an efficient way for development.
