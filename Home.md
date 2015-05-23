@@ -28,6 +28,8 @@ At that time let's use the E2D3.
 
 With E2D3 you can transfer the summarized data on Excel easily to data visualization templates which made by other programmers. 
 
+
+
 We are still developing now, but we are developing with the aim of realization of the following content. 
 
 ・Use of interactive data visualization in presentation. 
