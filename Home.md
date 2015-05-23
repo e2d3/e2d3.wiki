@@ -16,7 +16,9 @@ Please search for the keyword E2D3 on Office store and insert E2D3 to Excel shee
 
 ## What is E2D3?
 And also E2D3 is the name of the project which trying to share the data visualization templates that can be used on Excel. 
+
 There are a lot of cool and interactive data visualization which works on the browser. 
+
 But if you try to visualize the data that you have, it does not go so easily.It is almost impossible for those who cannot program. 
 
 At that time let's use the E2D3. 
