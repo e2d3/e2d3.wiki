@@ -15,10 +15,10 @@
 # }
 ###
 class ChartDataKeyValueMap
-  # 1行目のヘッダが格納された配列(上記で言うと、["a","b","c"])
-  # オプションで外部からヘッダが渡されることもある
+  # array which is contained first row as header(e.g. ["a","b","c"])
+  # Option is allowed to pass a header from outside.
   header:
 
-  # 格納されている全ての値を返す
+  # return all contained value
   values: () ->
 ```
