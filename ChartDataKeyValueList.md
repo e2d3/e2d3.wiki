@@ -1,7 +1,7 @@
 ### ChartDataKeyValueList
 ```coffee
 ###
-# head each row and value map
+# header each row and value map
 #
 # original data:
 # a,b,c,d
