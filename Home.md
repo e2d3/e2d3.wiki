@@ -31,7 +31,11 @@ We are still developing now, but we are developing with the aim of realization o
 
 ## What can E2D3 do?
 Not only data visualization, E2D3 can do anything which works on the browser. 
+
 The name of E2D3 contains the word D3, but you do not need to use the D3.js. 
+
 It is possible to make the 3D representation in three.js. You can use even React.js. 
+
 Please do not stick only to data visualization. 
+
 It is possible to display the results by machine learning on a browser and also possible to create a game with a map written in Excel.
