@@ -9,8 +9,11 @@ Anyway just try this.
 E2D3 is a free add_in application for Excel 2013 and Excel Online (also compatible for MacOS X). 
 
 You can get E2D3 at Office store. 
+
 To access the Office store through Excel, click the INSERT tab on the MENU Bar.
+
 Press the Application and Office store button on the emerging drop-down window. 
+
 Please search for the keyword E2D3 on Office store and insert E2D3 to Excel sheet. 
 
 
