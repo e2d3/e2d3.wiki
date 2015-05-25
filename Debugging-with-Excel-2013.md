@@ -25,7 +25,7 @@ A link, "Go into delegate mode", will be appear on the right top.
 
 Click the link and select "Yes (Y)" on Security warning. Warning appears because *Self Signature Certification is applied to *allow HTTP access to local host.
 
-<p align="center"><img src="images/security.png" width="400" /></p>
+![](http://e2d3.org/wp-content/uploads/2015/05/securityAlert.jpg)
 
 After the warning, access log of ***web server that you are using for E2D3 development will be shown.
 
