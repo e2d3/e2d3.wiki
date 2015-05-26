@@ -1,20 +1,20 @@
-### データ可視化テンプレートの構成
+### Data Visualization Template
 
-データ可視化テンプレートの構成について説明します。e2d3-contribの中のテンプレートは全てこの形式になっています。
+Description of data visualization template structure:  All e2d3-contrib templates are created in the following formats.
 
 ```
 +
-|-- README.md      # (必須) テンプレートの説明を記述したファイルです。テンプレート一覧でも使用されます。
-|-- LICENSE        # (あった方が良い) テンプレートのライセンスを記述したファイル
-|-- data.{csv,tsv} # (必須) サンプル用データ
-|-- main.js        # (必須) メインスクリプト本体
-|-- main.css       # (オプション) テンプレート用のcss
-|-- thumbnail.png  # (必須) テンプレート一覧画面で使用されるサムネイル
-|-- ...            # (オプション) その他必要な外部モジュール、画像ファイル
+|-- README.md      # (Mandatory) File describing template.  Also used in template directory. 
+|-- LICENSE        # (Optional- desirable) License information about the template 
+|-- data.{csv,tsv} # (Mandatory) Data samples
+|-- main.js        # (Mandatory) Mainscript
+|-- main.css       # (Optional) Template css
+|-- thumbnail.png  # (Mandatory) Thumbnail used on template directory
+|-- ...            # (Optional) Other outside module, picture files, etc.
 ```
 
 
-### メインスクリプト: main.js
+### Mainscript: main.js
 
 E2D3からはmain.jsが一番始めにロードされ呼び出されます。
 
