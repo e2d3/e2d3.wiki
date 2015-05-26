@@ -92,7 +92,7 @@ Next, you explain what kind of template you made into the text box which is show
 
 <p align="left"><img src="images/adding_07.png" width="400" /></p>
 
-Pull requestの送信に成功すると上記のような画面になるので、E2D3のメンバーにマージされるまで待ちます。
+When you succeed in sending a pull request you see the view above. Please wait until the request is merged by E2D3 members.
 
 In some cases, you will receive a request for adjustment. When you receive them, please make an amend on draft and repeat "commit and push" the file.
 
