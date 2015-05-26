@@ -1,24 +1,24 @@
-### データ可視化テンプレートを新しく追加する
+### Adding your template to E2D3
 
-E2D3のデータ可視化テンプレートは、GitHubのe2d3-contribレポジトリがそのままExcel上で表示されるような仕組みになっています。
+An e2d3-contrib repository on GitHub is shown as a data visualisation template on the spread sheet which is connected to E2D3.
 
-新しくテンプレートを作成しE2D3ユーザ全員に公開してもよいなと思った場合には、e2d3-contribに対してpull requestを投げてみてください。
+When you are ready to share the brand-new template, which you made, to all E2D3 users, you send a pull request to e2d3-contrib.
 
-下記に大まかな一連の手順を示します。gitやGitHubの使い方はもっと詳しく解説してあるサイトがたくさんあるので、よくわからなかったらそちらを参照してください。
+I will show the procedures below. I recommend you to review other web sites which explain how to use git and GitHub when you have troubles to follow the procedures.
 
 
-#### 1. e2d3-contribレポジトリをForkする
+#### 1. fork an e2d3-contrib repository
 
-作業を始めるにあたって、初めにレポジトリをForkして自分専用に分岐させます。GitHubのe2d3-contribのレポジトリで右上のForkボタンを押してください。
+When you start the series of process, you have to fork the repository to make a branch in your PC. Please press the “Fork” button which is in upper right corner on the a page of an e2d3-contrib repository.
 
 <p align="left"><img src="images/adding_01.png" width="400" /></p>
 
-もし、プロジェクトに所属していたりして、Fork先に複数の選択肢がある場合は一覧が表示されるので、適切なものを選択します（普通は個人のものを選びます）。
+f you have joined other projects before, you would pick up a proper branch from the list of several options as branches which are to be forked to. Usually a personal repository should be chosen.
 
-これで自分のレポジトリ一覧にe2d3-contribのレポジトリが表示されるようになります。
+Then, you will see a e2d3-contrib repository on your repository list.
 
 
-#### 2. レポジトリを自分の手元のPCにcloneする
+#### create a clone of repository in your own PC
 
 ```bash
 $ git clone git@github.com:chimerast/e2d3-contrib.git
@@ -30,9 +30,9 @@ Resolving deltas: 100% (215/215), done.
 Checking connectivity... done.
 ```
 
-次に、Forkした個人のレポジトリから、手元のPCに対してcloneを行います。
+Next, at your own PC, you create a clone of your repository which is forked. 
 
-#### 3. 作業用ブランチを作成する
+#### 3. create a branch
 
 ```bash
 $ cd e2d3-contrib
@@ -41,22 +41,22 @@ $ git checkout -b simple-pie-chart
 Switched to a new branch 'simple-pie-chart'
 ```
 
-cloneしたe2d3-contribディレクトリ移動し、新しい作業用ブランチを作成します。ここでは、simple-pie-chartという名前をつけていますが、どのようなテンプレートを追加するのか適切な名前をつけてください。
+You move to the e2d3-contrib directory which you made a clone in your PC. Then you make a new branch where you work. I named the branch as “simple-pie-chart” this time; however it is recommended for you to give a branch an appropriate name which shows what kind of template you add.
 
 
-#### 4. 新しい可視化テンプレートを作成する
+#### 4. make a brand-new data visualisation template
 
 ```bash
 $ cp -r barchart-javascript piechart-javascript
 $ e2d3
 ```
 
-新しい可視化テンプレートを作成してください。既存のテンプレートをコピーするところから始めても良いと思います(上ではbarchart-javascriptからコピーしています)。
+Now you can make a brand-new data visualisation template. It is also good to start with making a copy of existing template. In the example code box above, an existing template was copied from barchart-javascript.
 
-その後、e2d3コマンドを使用して、ブラウザで確認しつつテンプレートを編集し、最終的には Excel 2013 もしくは Excel Online で、データの更新やウィンドウサイズの変更をしても問題ないことを確認してください。
+After that, it is required to edit the template through browser with E2D3 commands. As the final check, you confirm that no problems happen when you update data and when you change the size of window on Excel 2013 or on Excel Online.
 
 
-#### 5. コミットしてプッシュする
+#### 5. commit and push
 
 ```bash
 # gitに新しく追加したファイルを通知する
