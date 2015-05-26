@@ -88,13 +88,13 @@ When the page for making a pull request shown up, you need to confirm that where
 
 Next, you explain what kind of template you made into the text box which is shown in the bottom. When you finish writing a comment, you put the button “ Create pull request”.
 
-In some cases, you will receive a request for adjustment. When you receive them, please make an amend on draft and repeat "commit and push" the file.
+
 
 <p align="left"><img src="images/adding_07.png" width="400" /></p>
 
 Pull requestの送信に成功すると上記のような画面になるので、E2D3のメンバーにマージされるまで待ちます。
 
-場合によっては修正依頼がコメントとして書かれることがあると思いますが、その場合は、修正を行ってコミット＆プッシュをしてください。
+In some cases, you will receive a request for adjustment. When you receive them, please make an amend on draft and repeat "commit and push" the file.
 
 
 #### 7. after merge
