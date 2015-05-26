@@ -72,23 +72,23 @@ $ git push origin simple-pie-chart
 作り終わったら、コミットしてGitHubにプッシュしてください。
 
 
-#### 6. Pull requestを作成する
+#### 6. send a pull request
 
-最後に、E2D3にpull requestを送信します。
+At last, you send a pull request.
 
 <p align="left"><img src="images/adding_04.png" width="400" /></p>
 
-プッシュし終わったらブラウザでGitHubの自分のレポジトリを見てみると「Compare & pull request」というボタンがあるので押します。
+When you have done the process “push”, you will find the button which says “Compare & Pull request” on your repository. You will press the button.
 
 <p align="left"><img src="images/adding_05.png" width="400" /></p>
 
-Pull request作成画面になったら、まず、どこからどこにpull requestを送信するのか確認してください。左側のbase forkがe2d3-contrib:master、右側のhead forkが今回新しく作成したブランチになるようにします（デフォルトのままで良いはずです）。
+When the page for making a pull request shown up, you need to confirm that where you are and to where you send a pull request. In the code, you will put e2d3-contrib:master as base fork on the left side and you will put the new branch which you make this time as head fork on the right side. There is no need to change the default.
 
 <p align="left"><img src="images/adding_06.png" width="400" /></p>
 
-続いて、下の方にあるテキストボックスにどのようなテンプレートを作成したのか、タイトルとともに記述してください。
+Next, you explain what kind of template you made into the text box which is shown in the bottom. When you finish writing a comment, you put the button “ Create pull request”.
 
-終わったら、「Create pull request」のボタンを押します。
+In some cases, you will receive a request for adjustment. When you receive them, please make an amend on draft and repeat "commit and push" the file.
 
 <p align="left"><img src="images/adding_07.png" width="400" /></p>
 
@@ -97,10 +97,10 @@ Pull requestの送信に成功すると上記のような画面になるので�
 場合によっては修正依頼がコメントとして書かれることがあると思いますが、その場合は、修正を行ってコミット＆プッシュをしてください。
 
 
-#### 7. マージ後
+#### 7. after merge
 
 <p align="left"><img src="images/adding_08.png" width="400" /></p>
 
-メンバーによってマージされると上記のように紫色の「Merged」という表示に切り替わります。
+When E2D3 members merge your file, the purple colored button "Merged" will show up.
 
-この状態になると、E2D3の本番システムにテンプレートが公開された状態になります。
+It means that your template has become available on the production environment of E2D3.
