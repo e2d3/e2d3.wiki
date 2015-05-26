@@ -5,6 +5,6 @@ This page tell you about how to set up a developing environment for adding new c
 * [Setup E2D3 fordevelopment](Setup-E2D3-for-development)
 * [Developing with web browser](Developing-with-web-browser)
 * ~~[Structure of data visualization template](Structure-of-data-visualization-template)~~
-* ~~[Adding your template to E2D3](Adding-your-template-to-E2D3)~~
+* [Adding your template to E2D3](Adding-your-template-to-E2D3)
 * [Debugging with Excel 2013](Debugging-with-Excel-2013)
 * [Debugging with Excel Online](Debugging-with-Excel-Online)
