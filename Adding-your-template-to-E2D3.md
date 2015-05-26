@@ -1,4 +1,4 @@
-### Adding your template to E2D3
+### Adding Your Template to E2D3
 
 An e2d3-contrib repository on GitHub is shown as a data visualisation template on the spread sheet which is connected to E2D3.
 
