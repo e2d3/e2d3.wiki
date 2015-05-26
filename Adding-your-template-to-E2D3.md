@@ -7,7 +7,7 @@ When you are ready to share the brand-new template, which you made, to all E2D3 
 I will show the procedures below. I recommend you to review other web sites which explain how to use git and GitHub when you have troubles to follow the procedures.
 
 
-#### 1. fork an e2d3-contrib repository
+#### 1. Fork an E2D3-contrib Repository
 
 When you start the series of process, you have to fork the repository to make a branch in your PC. Please press the “Fork” button which is in upper right corner on the a page of an e2d3-contrib repository.
 
@@ -18,7 +18,7 @@ f you have joined other projects before, you would pick up a proper branch from 
 Then, you will see a e2d3-contrib repository on your repository list.
 
 
-#### create a clone of repository in your own PC
+#### 2．Create a Clone of Repository in Your Own PC
 
 ```bash
 $ git clone git@github.com:chimerast/e2d3-contrib.git
@@ -32,7 +32,7 @@ Checking connectivity... done.
 
 Next, at your own PC, you create a clone of your repository which is forked. 
 
-#### 3. create a branch
+#### 3. Create a Branch
 
 ```bash
 $ cd e2d3-contrib
@@ -44,7 +44,7 @@ Switched to a new branch 'simple-pie-chart'
 You move to the e2d3-contrib directory which you made a clone in your PC. Then you make a new branch where you work. I named the branch as “simple-pie-chart” this time; however it is recommended for you to give a branch an appropriate name which shows what kind of template you add.
 
 
-#### 4. make a brand-new data visualisation template
+#### 4. Make a Brand-new Data Visualization Template
 
 ```bash
 $ cp -r barchart-javascript piechart-javascript
@@ -56,23 +56,23 @@ Now you can make a brand-new data visualisation template. It is also good to sta
 After that, it is required to edit the template through browser with E2D3 commands. As the final check, you confirm that no problems happen when you update data and when you change the size of window on Excel 2013 or on Excel Online.
 
 
-#### 5. commit and push
+#### 5. Commit and Push
 
 ```bash
-# gitに新しく追加したファイルを通知する
+# Notify the file which you add this time to git
 $ git add piechart-javascript
 
-# ローカルのレポジトリにコミットする
+# Make a commit to local repository
 $ git ci -m "Add simple pie chart"
 
-# GitHubにプッシュする
+# Push the file to GitHub
 $ git push origin simple-pie-chart
 ```
 
-作り終わったら、コミットしてGitHubにプッシュしてください。
+When you finished making a file, you commit the file and push it to GitHub.
 
 
-#### 6. send a pull request
+#### 6. Send a Pull Request
 
 At last, you send a pull request.
 
@@ -97,7 +97,7 @@ Pull requestの送信に成功すると上記のような画面になるので�
 In some cases, you will receive a request for adjustment. When you receive them, please make an amend on draft and repeat "commit and push" the file.
 
 
-#### 7. after merge
+#### 7. After Merge
 
 <p align="left"><img src="images/adding_08.png" width="400" /></p>
 
