@@ -16,60 +16,76 @@ Description of data visualization template structure:  All e2d3-contrib template
 
 ### Mainscript: main.js
 
+E2D3 calls and loads main.js first.
 E2D3からはmain.jsが一番始めにロードされ呼び出されます。
+
+main.js will be pre-processed; the browser will not read directly as Javascript.  Therefore we are asking to write in slightly different manners, for example, description of "requiure".
 
 main.jsは、そのままJavascriptとして直接ブラウザから読み込まれるのではなく、事前に処理がされます。そのため、requireの記述等、若干通常の書き方と異なったところがあります。
 
+Described below is main.js basic structure.  Update function is mandatory.  Additional functions can be added.
 下記がmain.jsの基本骨子です。update関数は必須ですが、ほかに独自に関数を定義しても問題ありません。
 
 ```js
 //# require=d3
 
-<初期化ブロック>
+<initialization block>
+
 
 function update(data) {
-  <データ更新ブロック>
+  <data update block>
 }
 ```
 
-#### 要求モジュール定義
+#### Required module definition  要求モジュール定義
 ```js
 //# require=d3
 ```
 
+The first line describes modules with conma separated value.  Once modules are read, modules are given same variable name and readt to be used within main.js program.  Example: d3 module will be under d3 variable.
 一番最初の行に、読み込むモジュールをカンマ区切りで記述します。読み込んだモジュールは、モジュール名と同じ変数名がつけられ、main.jsのプログラム内で使用出来るようになります(d3モジュールだったら、d3という変数にそのモジュールが入っています)。
 
+If you wish to change the name of the variable, you can do so by connecting originally defined variable with "=" 
 もし、変数名を変更したい場合は、"="でつなぐことで独自に定義した変数に代入することが出来ます。
 
 ```js
 //# require=d3=d3,$=jquery,_=lodash,React=react
 ```
 
+The modules to load must be compatible with AMD format.  ([Please see later section[adding outside module]](#add outside module))
 ロードするモジュールは、AMD形式に対応している必要があります([後述[外部モジュールの追加について]](#外部モジュールの追加について)します)。
 
 
-#### 暗黙の変数と関数
+#### Implicit variable and function  暗黙の変数と関数
 
+main.js defines multiple implicit variables and functions, defined outside.
 main.jsにはいくつか外側で定義された、暗黙の変数と関数が定義されています。
 
-##### root 変数
+##### root variables
 
+HTMLElement for target drawing is included.  Please write programs to draw within the HTMLElement.
 描画するべき先のHTMLElementが入っています。必ずこの中に描画を行うようにプログラムを記述してください。
 
+Data visualization templates are used outside E2D3.  Please avoid E2D3 dependent coding.
 データ可視化テンプレートはE2D3以外からも利用出来るようになっているため、E2D3を前提としたコーディングは避けるべきです。
 
-##### baseUrl変数
+##### baseUrl variables
 
+
+Data visualization templates' standard URL can be found here.  Used when reading picture and/or files within template folders.
 データ可視化テンプレートの基準URLが入っています。テンプレートのフォルダ内の画像やファイルを読み込む際に利用します。
 
-##### reload() 関数
+##### reload() function
 
+Calls for update() function using same data as previously used.  Mainly used when re-drawing after launching program and read outside data (for example, map data) asynchronously.
 前回と同じデータで再度update()関数を呼び出します。主に、起動時に非同期で外部ファイル(例えば地図データ等)を読み込んだ後、再描画する際に利用します。
 
+Can be also used to re-draw when template variables are changed by drop-down.
 ドロップダウン等で、テンプレート内部の変数が変更された後に再描画するために利用することも出来ます。
 
 
-#### 初期化ブロック
+#### Initialization block
+
 
 main.jsの初回読み込み時だけでなく、Windowのリサイズが起きた等、環境が大きく変わった際に呼び出されます。
 
