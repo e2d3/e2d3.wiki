@@ -51,7 +51,6 @@ If you wish to change the name of the variable, you can do so by connecting orig
 ```
 
 The modules to load must be compatible with AMD format.  ([Please see later section[adding outside module]](#add outside module))
-ロードするモジュールは、AMD形式に対応している必要があります([後述[外部モジュールの追加について]](#外部モジュールの追加について)します)。
 
 
 #### Implicit variable and function 
