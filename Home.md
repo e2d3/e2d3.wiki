@@ -30,13 +30,13 @@ With E2D3 you can transfer the summarized data on Excel easily to data visualiza
 
 
 
-We are still developing now, but we are developing with the aim of realization of the following content. 
+E2D3 development team and contributors in the world are still developing this product, for these use-cases below:
 
-・Use of interactive data visualization in presentation. 
+・Use it in presentation; to use interactive data visualization.
 
-・The notice from the data visualization in the data analysis. 
+・To get new findings from the data visualization/data analysis by E2D3.
 
-・Share visualized data with the SNS such as Facebook or Twitter. 
+・Share visualized data easily via SNS such as Facebook or Twitter. 
 
 
 
