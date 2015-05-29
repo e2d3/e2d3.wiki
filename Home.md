@@ -6,7 +6,7 @@
 ## Let's try E2D3!
 Anyway just try this. 
 
-E2D3 is a free add_in application for Excel 2013 and Excel Online (also compatible for MacOS X). 
+E2D3 is a free add-in application for Excel 2013 and Excel Online (also compatible for Mac OS X). 
 
 You can get E2D3 at Office store. 
 
