@@ -19,7 +19,7 @@
 ### [ホーム/Home](Home_ja)
 
 ### [開始する/Getting Started](Getting-Started_ja)
-* [E2D3開発環境を整える/Setup E2D3 for development](Setup-E2D3-for-development_ja)
+* [E2D3開発環境を整える/Setting up E2D3 development environment](Setup-E2D3-for-development_ja)
 * [ブラウザで開発する/Developing with web browser](Developing-with-web-browser_ja)
 * [データ可視化テンプレートの構造/Structure of data visualization template](Structure-of-data-visualization-template_ja)
 * [自作のテンプレートをE2D3に追加する/Adding your template to E2D3](Adding-your-template-to-E2D3_ja)
