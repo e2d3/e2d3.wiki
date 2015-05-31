@@ -12,7 +12,7 @@ will be displayed when Excel is ready to refer to templates in a *local server.
 
 #### 2. Launching E2D3 on Excel
 
-*Insert E2D3 on Excel (Insert -> Office *Applications -> search "E2D3" from Store).
+*Insert E2D3 on Excel (Insert -> Office Add-ins (Office Apps) -> search "E2D3" from Store).
 
 #### 3. 4. Referring to a Local server
 
