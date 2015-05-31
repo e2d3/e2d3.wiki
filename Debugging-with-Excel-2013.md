@@ -8,11 +8,11 @@ Start a Web server by inputting 'e2d3' command.
 [E2D3] Webserver(SSL) started at https://0.0.0.0:8443
 ```
 
-will be displayed when Excel is ready to refer to templates in a *local server.
+will be displayed when Excel is ready to refer to local templates.
 
 #### 2. Launching E2D3 on Excel
 
-*Insert E2D3 on Excel (Insert -> Office Add-ins (Office Apps) -> search "E2D3" from Store).
+Insert E2D3 on Excel (Insert -> Office Add-ins (Office Apps) -> search "E2D3" from Store).
 
 #### 3. 4. Referring to a Local server
 
@@ -23,11 +23,11 @@ A link, "Go into delegate mode", will be appear on the right top.
 
 <p align="center"><img src="images/delegate.jpg" width="600" /></p>
 
-Click the link and select "Yes (Y)" on Security warning. Warning appears because *Self Signature Certification is applied to *allow HTTP access to local host.
+Click the link and select "Yes (Y)" on Security warning. Warning appears because Self Signature Certification is applied to allow HTTP access to local host.
 
 ![](http://e2d3.org/wp-content/uploads/2015/05/securityAlert.jpg)
 
-After the warning, access log of ***web server that you are using for E2D3 development will be shown.
+After the warning, access log of web server that you are using for E2D3 development running in local will be shown.
 
 
 Now templates developed in *local server is ready *to load and you can open it on *your web browser to debug.
