@@ -1,24 +1,31 @@
 ### Adding Your Template to E2D3
 
-An e2d3-contrib repository on GitHub is shown as a data visualisation template on the spread sheet which is connected to E2D3.
+Data visualization templates list in the E2D3 application internally refers to the `e2d3-contrib` repository on this GitHub.
 
-When you are ready to share the brand-new template, which you made, to all E2D3 users, you send a pull request to e2d3-contrib.
+This means, you can deploy your new template to all E2D3 users by adding it to the repository.
 
-I will show the procedures below. I recommend you to review other web sites which explain how to use git and GitHub when you have troubles to follow the procedures.
+If you wish to publish your chart to E2D3, feel free to send a pull-request to  `e2d3-contrib` repository.
+
+Following steps are the basic guide of how to contribute your work to the repository.
+
+If you have questions about the detail of git and GitHub usage, there’s many websites explain about it so please search and refer it.
 
 
-#### 1. Fork an E2D3-contrib Repository
+#### 1. Fork the repository
 
-When you start the series of process, you have to fork the repository to make a branch in your PC. Please press the “Fork” button which is in upper right corner on the a page of an e2d3-contrib repository.
+First, let's fork the `e2d3-contrib` repository and create a your own branch from it.
+
+To fork the repository, open up a `e2d3-contrib` repository page on GitHub and hit the "Fork" button.
 
 <p align="left"><img src="http://e2d3.org/wp-content/uploads/2015/05/01b.jpg" width="400" /></p>
 
-f you have joined other projects before, you would pick up a proper branch from the list of several options as branches which are to be forked to. Usually a personal repository should be chosen.
+NOTE: If you see the list of multiple forking destinations in case if you have joined to other projects before, you'll need to choose a certain one from it. Generally your personal repository should be the best option.
 
-Then, you will see a e2d3-contrib repository on your repository list.
+After forking the repository, you'll see it on your own repositories list.
 
+#### 2．Clone the repository to your local machine
 
-#### 2．Create a Clone of Repository in Your Own PC
+Next step is to clone the forked repository to your local machine.
 
 ```bash
 $ git clone git@github.com:chimerast/e2d3-contrib.git
@@ -30,9 +37,9 @@ Resolving deltas: 100% (215/215), done.
 Checking connectivity... done.
 ```
 
-Next, at your own PC, you create a clone of your repository which is forked. 
+#### 3. Create a branch
 
-#### 3. Create a Branch
+Then create a working branch in the cloned directory.
 
 ```bash
 $ cd e2d3-contrib
@@ -41,22 +48,28 @@ $ git checkout -b simple-pie-chart
 Switched to a new branch 'simple-pie-chart'
 ```
 
-You move to the e2d3-contrib directory which you made a clone in your PC. Then you make a new branch where you work. I named the branch as “simple-pie-chart” this time; however it is recommended for you to give a branch an appropriate name which shows what kind of template you add.
+Replace "simple-pie-chart" to any branch name you like (e.g. the name of the new template)
 
 
-#### 4. Make a Brand-new Data Visualization Template
+#### 4. Developing new data visualization template
+
+Okay, now you are ready to develop a new template on it.
+
+We recommend you to start with making a copy of existing template. Following example copies a bar chart template to "piechart-javascript" directory.
 
 ```bash
 $ cp -r barchart-javascript piechart-javascript
 $ e2d3
 ```
 
-Now you can make a brand-new data visualisation template. It is also good to start with making a copy of existing template. In the example code box above, an existing template was copied from barchart-javascript.
+After that you can modify the template code and debug it by opening it on a web browser.
 
-After that, it is required to edit the template through browser with E2D3 commands. As the final check, you confirm that no problems happen when you update data and when you change the size of window on Excel 2013 or on Excel Online.
+As the final check, please confirm that it perfectly works on Excel 2013 and Excel Online. For example, please check whether it has no issues when updating the data and changing the window size.
 
 
-#### 5. Commit and Push
+#### 5. Commit, then push
+
+Once you finished creating the new template, let's commit it and push it to GitHub.
 
 ```bash
 # Notify the file which you add this time to git
@@ -69,38 +82,35 @@ $ git ci -m "Add simple pie chart"
 $ git push origin simple-pie-chart
 ```
 
-When you finished making a file, you commit the file and push it to GitHub.
-
-
 #### 6. Send a Pull Request
 
-At last, you send a pull request.
+Okay, the last step is sending a pull request to `E2D3-contrib` repository.
 
 <p align="left"><img src="http://e2d3.org/wp-content/uploads/2015/05/04b.png" width="400" /></p>
 
-When you have done the process “push”, you will find the button which says “Compare & Pull request” on your repository. You will press the button.
+After pushing your commit to GitHub, you will see the “Compare & Pull request” button on your repository.
+
+Click it to open a pull request screen.
 
 <p align="left"><img src="images/adding_05.png" width="400" /></p>
 
-When the page for making a pull request shown up, you need to confirm that where you are and to where you send a pull request. In the code, you will put e2d3-contrib:master as base fork on the left side and you will put the new branch which you make this time as head fork on the right side. There is no need to change the default.
+Please make sure that the base fork points to `e2d3-contrib:master` and the head fork points to your branch.
 
 <p align="left"><img src="http://e2d3.org/wp-content/uploads/2015/05/06b.png" width="400" /></p>
 
-Next, you explain what kind of template you made into the text box which is shown in the bottom. When you finish writing a comment, you put the button “ Create pull request”.
-
-
+When you see the pull request comment form, please fill it with the description of your new chart and send a pull request.
 
 <p align="left"><img src="images/adding_07.png" width="400" /></p>
 
-When you succeed in sending a pull request you see the view above. Please wait until the request is merged by E2D3 members.
+When you succeed in sending a pull request, you'll see this screen. The request needs to be reviewed and merged by E2D3 members, so please wait until that.
 
-In some cases, you will receive a request for adjustment. When you receive them, please make an amend on draft and repeat "commit and push" the file.
+In some cases, you may receive a modification request. When you receive the request, please fix your commit and repeat the push process.
 
 
 #### 7. After Merge
 
 <p align="left"><img src="images/adding_08.png" width="400" /></p>
 
-When E2D3 members merge your file, the purple colored button "Merged" will show up.
+Once your commit is merged to E2D3, the purple colored button "Merged" will show up.
 
-It means that your template has become available on the production environment of E2D3.
+This means that your template has become available on the production environment of E2D3.
