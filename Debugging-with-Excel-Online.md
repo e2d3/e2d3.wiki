@@ -16,9 +16,7 @@ Access to [https://localhost:8443](https://localhost:8443) and accept to use SSL
 
 For example, on Google Chrome, click a link 'Advanced' and then click 'Proceed to localhost (unsafe)'
 
-**= NOTICE =**
-
-If you skip this procedure, the contents doesn't show well like this image below.
+**NOTICE;** If you skip this procedure, the contents doesn't show well like this image below.
 
 ![no_contents_in_localhost_ssl_error](http://e2d3.org/wp-content/uploads/2015/05/no_contents_in_localhost_ssl_error.png)
 
