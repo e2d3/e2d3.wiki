@@ -18,6 +18,7 @@ Excel Onlineでのデバッグに使用するブラウザで、[https://localhos
 例えばChromeだと、詳細設定のリンクをクリックした後、一番下に表示されるlocalhostにアクセスするというリンクをクリックしてください。
 
 **【重要】**
+
 この作業をしなかった場合、下記の画像のようにデバッグモードでコンテンツが表示されない場合があります。
 
 ![no_contents_in_localhost_ssl_error](http://e2d3.org/wp-content/uploads/2015/05/no_contents_in_localhost_ssl_error.png)
