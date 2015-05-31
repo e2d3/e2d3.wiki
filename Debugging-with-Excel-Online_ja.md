@@ -13,7 +13,7 @@
 
 #### 2. SSLの証明書の使用を許可する
 
-&color(red,#ffffff){Excel Onlineでのデバッグに使用するブラウザで、[https://localhost:8443](https://localhost:8443)に一度アクセスし証明書の使用許可を行ってください。}
+Excel Onlineでのデバッグに使用するブラウザで、[https://localhost:8443](https://localhost:8443)に一度アクセスし証明書の使用許可を行ってください。
 
 例えばChromeだと、詳細設定のリンクをクリックした後、一番下に表示されるlocalhostにアクセスするというリンクをクリックしてください。
 
