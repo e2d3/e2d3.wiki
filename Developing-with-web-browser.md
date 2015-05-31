@@ -1,6 +1,3 @@
-Developing with a web browser
-====
-
 ## Developing with a web browser
 
 Developing with a web browser and then checking on Excel is a better way than developing on Excel from the first.
