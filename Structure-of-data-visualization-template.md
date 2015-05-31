@@ -112,7 +112,7 @@ Data file(s) are read when data visualization template is inserted on Excel for 
 
 We support CSV and TSV.  Please use either format.
 
-JSON files are not supported.  Our objective is to develop on Excel application.
+JSON files are not supported.  
 
 
 
