@@ -11,7 +11,7 @@ I will show the procedures below. I recommend you to review other web sites whic
 
 When you start the series of process, you have to fork the repository to make a branch in your PC. Please press the “Fork” button which is in upper right corner on the a page of an e2d3-contrib repository.
 
-<p align="left"><img src="images/adding_01.png" width="400" /></p>
+<p align="left"><img src="http://e2d3.org/wp-content/uploads/2015/05/01b.jpg" width="400" /></p>
 
 f you have joined other projects before, you would pick up a proper branch from the list of several options as branches which are to be forked to. Usually a personal repository should be chosen.
 
@@ -76,7 +76,7 @@ When you finished making a file, you commit the file and push it to GitHub.
 
 At last, you send a pull request.
 
-<p align="left"><img src="images/adding_04.png" width="400" /></p>
+<p align="left"><img src="http://e2d3.org/wp-content/uploads/2015/05/04b.png" width="400" /></p>
 
 When you have done the process “push”, you will find the button which says “Compare & Pull request” on your repository. You will press the button.
 
@@ -84,7 +84,7 @@ When you have done the process “push”, you will find the button which says �
 
 When the page for making a pull request shown up, you need to confirm that where you are and to where you send a pull request. In the code, you will put e2d3-contrib:master as base fork on the left side and you will put the new branch which you make this time as head fork on the right side. There is no need to change the default.
 
-<p align="left"><img src="images/adding_06.png" width="400" /></p>
+<p align="left"><img src="http://e2d3.org/wp-content/uploads/2015/05/06b.png" width="400" /></p>
 
 Next, you explain what kind of template you made into the text box which is shown in the bottom. When you finish writing a comment, you put the button “ Create pull request”.
 
