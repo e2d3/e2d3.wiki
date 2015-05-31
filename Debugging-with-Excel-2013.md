@@ -30,7 +30,7 @@ Click the link and select "Yes (Y)" on Security warning. Warning appears because
 After the warning, access log of web server that you are using for E2D3 development running in local will be shown.
 
 
-Now templates developed in *local server is ready *to load and you can open it on *your web browser to debug.
+Now templates developed in local server is ready to load and you can open it on your web browser to debug.
 
 You can activate LiveReload function on Excel 2013 with altering Internet Options as followings;
 
@@ -40,9 +40,9 @@ You can activate LiveReload function on Excel 2013 with altering Internet Option
 
 3. Select Local Intranet
 
-4. Click "*Site" button
+4. Click "Site" button
 
 5. Uncheck all check boxes
 
 
-After completing the settings as above and reboot Excel, you can refer to a template in local server and template will be reloaded whenever it is saved * on Editor.
+After completing the settings as above and reboot Excel, you can refer to a template in local server and template will be reloaded whenever it is saved by Editor.
