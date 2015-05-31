@@ -16,7 +16,7 @@ Access to [https://localhost:8443](https://localhost:8443) and accept to use SSL
 
 For example, on Google Chrome, click a link 'Advanced' and then click 'Proceed to localhost (unsafe)'
 
-**NOTICE**
+**= NOTICE =**
 
 If you skip this procedure, the contents doesn't show well like this image below.
 
