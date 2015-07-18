@@ -25,3 +25,5 @@
 * [自作のテンプレートをE2D3に追加する/Adding your template to E2D3](Adding-your-template-to-E2D3_ja)
 * [デバッグをExcel2013で行う/Debugging with Excel 2013](Debugging-with-Excel-2013_ja)
 * [デバッグをExcel Onlineで行う/Debugging with Excel Online](Debugging-with-Excel-Online_ja)
+
+### [API](API)
