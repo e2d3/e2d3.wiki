@@ -8,3 +8,5 @@
 * [新しくテンプレートを追加する](Adding-your-template-to-E2D3)
 * [Excel 2013 でのデバッグ](Debugging-with-Excel-2013)
 * [Excel Online でのデバッグ](Debugging-with-Excel-Online)
+
+[ハンズオン時のプレゼン資料 (Speaker Deck)](https://speakerdeck.com/chimerast/e2d3falseke-shi-hua-tenpuretowozuo-tutemiru)
