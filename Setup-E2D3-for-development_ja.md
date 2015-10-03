@@ -29,10 +29,17 @@ $ npm install -g e2d3
 
 #### データ可視化テンプレート群の取得と開発用サーバの実行
 
-まず、GitHubのe2d3-contribのcloneを行い、データ可視化テンプレート群を取得します。
+--------
+##### E2D3に作ったグラフテンプレートを公開する場合
+[データ可視化テンプレートを新しく追加する](https://github.com/e2d3/e2d3/wiki/Adding-your-template-to-E2D3_ja)
+
+にあるように、まず自身のアカウントにFORKした後、FORKしたリポジトリをcloneするようにしてください。
+--------
+
+GitHubのe2d3-contribのcloneを行い、データ可視化テンプレート群を取得します。
 
 ```bash
-$ git clone https://github.com/e2d3/e2d3-contrib.git
+$ git clone https://github.com/**your account**/e2d3-contrib.git
 ```
 
 さらに、そのディレクトリの中で`e2d3`コマンドを実行します。
