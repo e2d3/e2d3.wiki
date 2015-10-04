@@ -33,10 +33,21 @@ After that you should be able to use `e2d3` command (If not, please check whethe
 
 #### Cloning the repo and starting your dev server.
 
+***
+
+**Caution: To publish your E2D3 graph template:**
+
+You firstly need to fork the repo to your account and clone it.
+
+Refer to the following page for the further details;
+[Adding your template to E2D3](https://github.com/e2d3/e2d3/wiki/Adding-your-template-to-E2D3)
+
+***
+
 Firstly, clone `e2d3-contrib` repo on GitHub and get the chart templates. 
 
 ```bash
-$ git clone https://github.com/e2d3/e2d3-contrib.git
+$ git clone https://github.com/**your account**/e2d3-contrib.git
 ```
 
 Then execute "E2D3" command in the cloned directly. 
