@@ -3,7 +3,7 @@
 #### 必要なもの
 
 * **Excel 2013 もしくは Excel Online** - 開発はブラウザのみでも可能ですが、最終的な動作確認に必要です。Excel OnlineはMacOSX上のブラウザでも動作します。
-* **[Node.js 0.12.x](http://nodejs.org/)**
+* **[Node.js 5.3.x](http://nodejs.org/)**
 
 
 #### E2D3のプログラムの構成
