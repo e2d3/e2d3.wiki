@@ -3,7 +3,7 @@
 #### Required softwares
 
 * **Excel 2013 or Excel Online** - You don't technically need Excels as you only need a web-browser to start developing, however, you will need to have it when you debug the chart. Excel Online works on a web browser, even on Mac OS X.
-* **[Node.js 0.12.x](http://nodejs.org/)**
+* **[Node.js 5.3.x](http://nodejs.org/)**
 
 
 #### E2D3 GitHub repositories
