@@ -26,5 +26,8 @@
 * [デバッグをExcel2013で行う/Debugging with Excel 2013](Debugging-with-Excel-2013_ja)
 * [デバッグをExcel Onlineで行う/Debugging with Excel Online](Debugging-with-Excel-Online_ja)
 
+### [FAQ/Getting Started](Getting-Started_ja)
+
+
 ### API
 * [英語版APIドキュメントを参照](API)
