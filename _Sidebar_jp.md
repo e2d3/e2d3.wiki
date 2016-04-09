@@ -27,7 +27,7 @@
 * [デバッグをExcel Onlineで行う/Debugging with Excel Online](Debugging-with-Excel-Online_ja)
 
 ### FAQ
-* [delegate modeに入れない/Debugging with Excel 2013](Debugging-with-Excel-2013_ja)
+* [delegate modeに入れない/Debugging with Excel 2013](delegate-mode%E3%81%A7%E3%81%AE%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84)
 
 ### API
 * [英語版APIドキュメントを参照](API)
