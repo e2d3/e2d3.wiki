@@ -21,7 +21,9 @@
 
 ###◎原因 　環境によっては、無条件で自己署名SSL証明書提示サイトへのアクセスを拒否するため。
 
-https://localhosts:8443に接続時、自己署名SSL証明書を提示してきます。こちらの手順（https://github.com/e2d3/e2d3/wiki/Debugging-with-Excel-2013_ja）にあるように、自己署名SSL証明書提示のサイトにアクセスする警告ポップアップが現れ、接続を承認すると
+https://localhosts:8443に接続時、自己署名SSL証明書を提示してきます。こちらの手順
+（https://github.com/e2d3/e2d3/wiki/Debugging-with-Excel-2013_ja）
+にあるように、自己署名SSL証明書提示のサイトにアクセスする警告ポップアップが現れ、接続を承認すると
  https://localhosts:8443に接続できますが、ブラウザや環境によっては、警告ポップアップすら現れずに、https://localhosts:8443に接続できずという状態になります。この場合は、自己署名SSL証明書（https://localhosts:8443）から手動で証明書を取得し、ブラウザにインプリメントすれば、CRTL5回押しでdelegate modeに入れ、https://localhosts:8443に接続できるようになります。
 
 ###詳細手順はこちらのリンク先をご覧ください。
