@@ -1,7 +1,7 @@
 ## ☆delegate modeでのデバッグができない
 
 
-◎症状
+### ◎症状
 ローカルのe2d3-contrib内に存在するグラフのmain.jsまたはmain.cssを書き換えたうえ、書き換えた内容が正しく反映されているかをExcel上確認したいが、delegete modeに入れない。
 
 
