@@ -1,4 +1,4 @@
-☆delegate modeでのデバッグができない
+## ☆delegate modeでのデバッグができない
 
 
 ◎症状
