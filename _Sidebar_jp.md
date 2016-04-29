@@ -8,6 +8,9 @@
 * [Debugging with Excel 2013](Debugging-with-Excel-2013)
 * [Debugging with Excel Online](Debugging-with-Excel-Online)
 
+### FAQ
+* [delegate modeに入れない/Debugging with Excel 2013](delegate-mode%E3%81%AB%E5%85%A5%E3%82%8C%E3%81%AA%E3%81%84-Debugging-with-Excel-2013%E3%81%AE%E8%8B%B1%E8%AA%9E%E7%89%88)
+
 ### [API](API)
 * [ChartDataTable](ChartDataTable)
 * [ChartDataKeyValueList](ChartDataKeyValueList)
