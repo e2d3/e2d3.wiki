@@ -1,17 +1,17 @@
-### ◎症状
+### ◎Issue
 
-EXCEL2013,2016,onlineにて、delegate modeに入れない。
+EXCEL2013,2016,onlineにて、delegate modeにはいれない。
+Cannot login to delegate mode in EXCEL2013, EXCEL2016, online
 
+###◎症状が発生した手順 
+1. Open 簡易 Server and type "E2D3" in command line.
+2. Start the application and choose Insert -> My Apps -> E2D3 in Excel 2016.
+3. Click the screen on the application and click Ctrl key 5 times then click "Go into delegate mode" 
 
-###◎症状が発生した手順
-
-1. コマンドラインにE2D3と入力し、簡易サーバーを立ち上げる。
-2. EXCEL2016にて、挿入→マイアドイン→E2D3をクリックして、アプリを立ち上げる。
-3. アプリの画面をクリックし。Ctrlキーを5回クリック。Go into delegate modeをクリック。
-
-セキュリティー警告のダイアログも出力されませんし、ググラフのコードも閲覧することができません。ただし、Webブラウザ上でのdelegate modeに入るのは可能
-
-###◎原因 　環境によっては、無条件で自己署名SSL証明書提示サイトへのアクセスを拒否するため。
+You can change to "delegate mode" in the web browser although you cannot view the codes for the graph. The security warning dialog will not be shown. 
+ 
+###◎原因 　
+環境によっては、無条件で自己署名SSL証明書提示サイトへのアクセスを拒否するため。
 
 https://localhosts:8443に接続時、自己署名SSL証明書を提示してきます。[こちらの手順](https://github.com/e2d3/e2d3/wiki/Debugging-with-Excel-2013_ja)
 にあるように、自己署名SSL証明書提示のサイトにアクセスする警告ポップアップが現れ、接続を承認するとhttps://localhosts:8443に接続できますが、ブラウザや環境によっては、警告ポップアップすら現れずに、https://localhosts:8443に接続できずという状態になります。この場合は、自己署名SSL証明書（https://localhosts:8443）から手動で証明書を取得し、ブラウザにインプリメントすれば、CRTL5回押しでdelegate modeに入れ、https://localhosts:8443に接続できるようになります。
@@ -52,4 +52,3 @@ https://localhosts:8443に接続時、自己署名SSL証明書を提示してき
 
 ###(4)その他
 ###上記の方法でも改善しない場合は、E2D3を最新版にVer.upしてください。正常に動作することがあります。
-
