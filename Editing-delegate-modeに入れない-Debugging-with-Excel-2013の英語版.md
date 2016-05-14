@@ -1,3 +1,5 @@
+Title: What should I do if I cannot switch to delegate mode?(うまくsaveできなかったのでこちらに残しておきます。)
+
 ### ◎Issue
 You cannot switch to delegate mode in EXCEL2013, 2016, online.
 
@@ -8,7 +10,7 @@ You cannot switch to delegate mode in EXCEL2013, 2016, online.
 
 You can switch to delegate mode in the web browser although you cannot view the codes for the graph. The security warning dialog will not be shown. 
  
-###◎Cause To deny the unauthorized access to the websites with self-signed SSL certificate.
+###◎Cause   To deny the unauthorized access to the websites with self-signed SSL certificate.
 
 When you access to https://localhosts:8443, the self-signed SSL certificate will be shown.
 As stated in [Debugging with Excel 2013](https://github.com/e2d3/e2d3/wiki/Debugging-with-Excel-2013), you can access to https://localhosts:8443 by authorizing the security warning pop up.
