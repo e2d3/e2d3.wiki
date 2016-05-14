@@ -3,7 +3,7 @@ You cannot switch to delegate mode in EXCEL2013, 2016, online.
 
 ###◎How does this happen?
 1. Open 簡易 Server and type "E2D3" in command line.
-2. Start the application and choose Insert -> My Apps -> E2D3 in Excel 2016.
+2. Start the application and click Insert -> My Apps -> E2D3 in Excel 2016.
 3. Click the screen of the application and click Ctrl key 5 times then click "Go into delegate mode" 
 
 You can switch to delegate mode in the web browser although you cannot view the codes for the graph. The security warning dialog will not be shown. 
@@ -12,7 +12,7 @@ You can switch to delegate mode in the web browser although you cannot view the 
 To deny the unauthorized access to the websites with self-signed SSL certificate.
 
 When you access to https://localhosts:8443, the self-signed SSL certificate will be shown.
-As stated in [こちらの手順](https://github.com/e2d3/e2d3/wiki/Debugging-with-Excel-2013_ja), you can access to https://localhosts:8443 by authorizing the security warning pop up.
+As stated in [Debugging with Excel 2013](https://github.com/e2d3/e2d3/wiki/Debugging-with-Excel-2013), you can access to https://localhosts:8443 by authorizing the security warning pop up.
 However, it does not work in some browsers and environments and there will be no warning popup.
 In this case, you need to manually get the certificate through self-signed SSL certificate (https://localhosts:8443) and implement it in your browser. Then you can access to https://localhosts:8443 by clicking delegate mode 5 times.
 
