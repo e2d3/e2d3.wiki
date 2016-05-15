@@ -4,10 +4,10 @@ https://github.com/e2d3/e2d3/issues
 
 Please write below:
 
--description of issue
+-description of issue:不具合の説明。
 
--which chart
+-which chart：不具合が起きているチャート
 
--your OS and version,
+-your OS and version：ご使用のOSとバージョン
 
--your Excel version
+-your Excel version：ご使用のExcelのタイプ、バージョン
