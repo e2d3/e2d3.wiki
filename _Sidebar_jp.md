@@ -10,6 +10,7 @@
 
 ### FAQ
 * [cannot switch to delegate mode](cannot switch to delegate mode)
+* [How Can I report a issue?](How Can I report a issue)
 
 ### [API](API)
 * [ChartDataTable](ChartDataTable)
