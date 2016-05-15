@@ -2,7 +2,7 @@
 You cannot switch to delegate mode in EXCEL2013, 2016, online.
 
 ###◎How does this happen?
-1. Open 簡易 Server and type "E2D3" in command line.
+1. Open a basic web server and type "E2D3" in command line.
 2. Start the application and click Insert -> My Apps -> E2D3 in Excel 2016.
 3. Click the screen of the application and click Ctrl key 5 times then click "Go into delegate mode"
 
