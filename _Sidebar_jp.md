@@ -32,6 +32,7 @@
 
 ### FAQ
 * [delegate modeに入れない/Debugging with Excel 2013](delegate-mode%E3%81%A7%E3%81%AE%E3%83%87%E3%83%90%E3%83%83%E3%82%B0%E3%81%8C%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84)
+* [改善要望を連絡するには？How Can I report a issue?](How Can I report a issue_ja)
 
 ### API
 * [英語版APIドキュメントを参照](API)
