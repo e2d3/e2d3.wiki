@@ -13,6 +13,7 @@ Description of data visualization template structure:  All e2d3-contrib template
 |-- ...            # (Optional) Other outside module, picture files, etc.
 ```
 
+_Caution: You have to keep file size under 1MB in every files._
 
 ### Mainscript: main.js
 
@@ -125,4 +126,3 @@ RequireJS requires AMD format descriptions which maybe difficult for some.  main
 Outside module other than main.js has to be described in [AMD format(https://github.com/amdjs/amdjs-api/wiki/AMD) , including the portion described by yourself.
 
 Of you search Module js file and found `define.amd`, it should be compatible with AMD format.  In general, most of well known libraries are compatible.
-
