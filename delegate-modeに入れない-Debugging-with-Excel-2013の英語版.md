@@ -30,19 +30,17 @@ Follow the procedures below.
 
 
 （２）Import the Certificate
-
-* Chromeのメニューボタンを押下して、「設定」を開く。
-* 「詳細設定を表示」を選び、HTTP/SSLの「証明書の管理」ボタンを押下する。
-* ウィンドウが開くので、「インポート」ボタンを押下する。
-* 証明書のインポートウィザードが開くので、「次へ」。
-* インポートする証明書ファイルを選ぶので、「参照」ボタンを押下して、先ほどエクスポートしたファイルを選択し、「次へ」。
+* Select "Menu" button of your Browser to open the "Setting" window.
+* Select the command "view the details of setting" and press the "certificate manager" button for HTTP/SSL.
+* Press the "import" button in the new window.
+* Press the "Next" button in the certificate import wizard.
+* Chose the certificate file to import.If you press the "refer" button, you can find the certificate file which you have exported.
 * 証明書ストアを選ぶので、「参照」ボタンを押下して、「信頼されたルート証明機関」を選び、「次へ」。
-
-インポートが完了するので、ウィンドウを閉じる。
+* Close the window as the import process have been completed.
 
 （３）check
 
-* Chromeを終了して、起動しなおす。
+* Close the browser. Restart the machine.
 * 自己署名SSL証明書のサイトにアクセスする。（URLはhttpsから始まる）
 
 アドレスバーの鍵が変わっている事を確認する。
