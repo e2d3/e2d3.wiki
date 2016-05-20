@@ -45,10 +45,9 @@ Follow the procedures below.
 * Close the browser. Restart the machine.
 * Go to the website of a self-signed SSL certificate, whose URL starts with https.
 
+Now you can see the rock icon in the URL address bar has been changed.
 
-アドレスバーの鍵が変わっている事を確認する。
+[reference](http://yanor.net/wiki/?Windows-%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%2FChrome%2F%E8%87%AA%E5%B7%B1%E7%BD%B2%E5%90%8DSSL%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E8%A8%B1%E5%8F%AF%E3%81%99%E3%82%8B)
 
-[出典先](http://yanor.net/wiki/?Windows-%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%2FChrome%2F%E8%87%AA%E5%B7%B1%E7%BD%B2%E5%90%8DSSL%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E8%A8%B1%E5%8F%AF%E3%81%99%E3%82%8B)
 
-(4)その他
-上記の方法でも改善しない場合は、E2D3を最新版にVer.upしてください。正常に動作することがあります。
+If there is no progress after you follow all the procedures above, update E2D3 to the latest version. It may help you.
