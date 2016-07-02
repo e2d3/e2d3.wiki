@@ -42,10 +42,8 @@ Please process following methods;
 
 Please confirm if key icon which placed address bar has changed.
 
-
-アドレスバーの鍵が変わっている事を確認する。
-
 [出典先](http://yanor.net/wiki/?Windows-%E3%82%A2%E3%83%97%E3%83%AA%E3%82%B1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%2FChrome%2F%E8%87%AA%E5%B7%B1%E7%BD%B2%E5%90%8DSSL%E8%A8%BC%E6%98%8E%E6%9B%B8%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%88%E3%82%92%E8%A8%B1%E5%8F%AF%E3%81%99%E3%82%8B)
 
-###(4)その他
-###上記の方法でも改善しない場合は、E2D3を最新版にVer.upしてください。正常に動作することがあります。
+###4. Others
+###If you haven't solve this problem as above process, please try to update for latest version of E2D3. 
+
