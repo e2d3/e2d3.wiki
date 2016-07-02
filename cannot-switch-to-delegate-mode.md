@@ -15,35 +15,33 @@ As stated in [Debugging with Excel 2013](https://github.com/e2d3/e2d3/wiki/Debug
 However, it does not work in some browsers and environments and there will be no warning popup.
 In this case, you need to manually get the certificate through self-signed SSL certificate (https://localhosts:8443) and implement it in your browser. Then you can access to https://localhosts:8443 by clicking delegate mode 5 times.
 
-###解決手段
-下記手順を実行してください。
+###How to solve this situation
+Please process following methods;
 
-（１）証明書のエクスポート
+1. Export to certification
+-Access to "a self signed SSL certification" (URL starts "https")
+-Click key icon which placed beggining of address bar
+-Click "Information of certification" in connection tab
+-Select "detail" tab and press "copy in your file"
+-Click "next" button
+-Select "certification of PKCS#7" for export file type and go to next
+-Please save the file in your PC as you like, and go to next.
+-Close the wizard browser after exported this file
 
-* 自己署名SSL証明書のサイトにアクセスする。（URLはhttpsから始まる）
-* ChromeのアドレスバーからURLの先頭にある鍵のアイコンをクリックする。
-* 「接続」タブの「証明書情報」をクリックする。
-* 証明書のウィンドウが開くので、「詳細」タブを選び、「ファイルにコピー」ボタンを押下する。
-* 証明書のエクスポートのウィザードが開くので、「次へ」を押下する。
-* エクスポートファイル形式で「PKCS#7証明書」を選び、「次へ」。
-* 参照ボタンを押下して、適当なフォルダを選び、適当なファイル名を付け、「次へ」。
-* エクスポートが完了するので、「完了」ボタンを押下して、ウィザードを閉じる。
+2. Import to certification
+-Open "settings" from menu button in Chrome
+-Press "import" button after open the window
+-Press next button after opend import wizard of certification
+-Select exported certification which you saved process 1., select next button
+-Press "reference" button and select certifying authority which trusted route, press next button
+-Close window after completed import a certification.
 
-（２）証明書のインポート
+3. Verification
+-Close Chrome browser, re-start Chrome browser
+-Access to "a self signed SSL certification" (URL starts "https")
 
-* Chromeのメニューボタンを押下して、「設定」を開く。
-* 「詳細設定を表示」を選び、HTTP/SSLの「証明書の管理」ボタンを押下する。
-* ウィンドウが開くので、「インポート」ボタンを押下する。
-* 証明書のインポートウィザードが開くので、「次へ」。
-* インポートする証明書ファイルを選ぶので、「参照」ボタンを押下して、先ほどエクスポートしたファイルを選択し、「次へ」。
-* 証明書ストアを選ぶので、「参照」ボタンを押下して、「信頼されたルート証明機関」を選び、「次へ」。
+Please confirm if key icon which placed address bar has changed.
 
-インポートが完了するので、ウィンドウを閉じる。
-
-（３）確認
-
-* Chromeを終了して、起動しなおす。
-* 自己署名SSL証明書のサイトにアクセスする。（URLはhttpsから始まる）
 
 アドレスバーの鍵が変わっている事を確認する。
 
