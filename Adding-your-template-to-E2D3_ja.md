@@ -1,3 +1,10 @@
+*初心者の方は，*
+
+*[データ可視化テンプレートを新しく追加する（Github Desktop を用いる方法）](https://github.com/e2d3/e2d3/wiki/Adding-your-template-to-E2D3-with-GithubDesktop_ja)*
+
+*を参照して下さい。*
+
+
 ### データ可視化テンプレートを新しく追加する
 
 E2D3のデータ可視化テンプレートは、GitHubのe2d3-contribレポジトリがそのままExcel上で表示されるような仕組みになっています。
