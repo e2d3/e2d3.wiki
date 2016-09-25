@@ -2,7 +2,7 @@
 
 *[データ可視化テンプレートを新しく追加する](https://github.com/e2d3/e2d3/wiki/Adding-your-template-to-E2D3_ja)*
 
-*と同じ内容を、コマンドラインの代わりに Github Desktop を用いて行う方法を解説します。*
+*の内容をコマンドラインの代わりに Github Desktop を用いて行う方法を解説します。*
 
 *事前に GitHub のアカウント作成と [Github Desktop](https://desktop.github.com) のインストールが必要です。*
 
@@ -38,7 +38,7 @@ E2D3のデータ可視化テンプレートは、GitHubのe2d3-contribレポジ�
 
 <p align="left"><img src="images/adding-with-GithubDesktop_02.png" width="600" /></p>
 
-もし、プロジェクトに所属していたりして、Fork先に複数の選択肢がある場合は一覧が表示されるので、適切なものを選択します（普通は個人のものを選びます）。
+もし、プロジェクトに所属していたりしてFork先に複数の選択肢がある場合は、一覧が表示されるので、適切なものを選択します（普通は個人のものを選びます）。
 
 <p align="left"><img src="images/adding-with-GithubDesktop_03.png" width="600" /></p>
 
@@ -92,21 +92,21 @@ E2D3のデータ可視化テンプレートは、GitHubのe2d3-contribレポジ�
 
 #### 左下の「Commit to (ブランチ名)」をクリック。（コミット）
 
-<p align="left"><img src="images/adding-with-GithubDesktop_09.png" width="600" /></p>
+<p align="left"><img src="images/adding-with-GithubDesktop_09.png" width="200" /></p>
 
 #### 右上の「publish」をクリック。（プッシュ）
 
-<p align="left"><img src="images/adding-with-GithubDesktop_10.png" width="600" /></p>
+<p align="left"><img src="images/adding-with-GithubDesktop_10.png" width="200" /></p>
 
 #### 右上の「Pull Request」をクリック。
 
-<p align="left"><img src="images/adding-with-GithubDesktop_11.png" width="600" /></p>
+<p align="left"><img src="images/adding-with-GithubDesktop_11.png" width="200" /></p>
 
 #### 内容を確認した上で「Send Pull Request」をクリック。（プルリクエスト）
 
-<p align="left"><img src="images/adding-with-GithubDesktop_12.png" width="600" /></p>
+<p align="left"><img src="images/adding-with-GithubDesktop_12.png" width="300" /></p>
 
-<p align="left"><img src="images/adding-with-GithubDesktop_13.png" width="600" /></p>
+<p align="left"><img src="images/adding-with-GithubDesktop_13.png" width="300" /></p>
 
 これで E2D3にプルリクエストが送られました。
 
@@ -140,7 +140,7 @@ web の Github に移り、Fork 元（☆で現れるページ）へ移動し、
 
 #### Github Desktop の Branch メニューから、先ほど作成したブランチを削除→Deleteをクリック。
 
-<p align="left"><img src="images/adding-with-GithubDesktop_17.png" width="600" /></p>
+<p align="left"><img src="images/adding-with-GithubDesktop_17.png" width="400" /></p>
 
 
 
