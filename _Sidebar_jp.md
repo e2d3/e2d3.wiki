@@ -27,6 +27,7 @@
 * [ブラウザで開発する/Developing with web browser](Developing-with-web-browser_ja)
 * [データ可視化テンプレートの構造/Structure of data visualization template](Structure-of-data-visualization-template_ja)
 * [自作のテンプレートをE2D3に追加する/Adding your template to E2D3](Adding-your-template-to-E2D3_ja)
+* [自作のテンプレートをE2D3に追加する（Github Desktop を用いる方法）/Adding your template to E2D3 with GithubDesktop](Adding-your-template-to-E2D3-with-GithubDesktop_ja)
 * [デバッグをExcel2013で行う/Debugging with Excel 2013](Debugging-with-Excel-2013_ja)
 * [デバッグをExcel Onlineで行う/Debugging with Excel Online](Debugging-with-Excel-Online_ja)
 
