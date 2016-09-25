@@ -92,7 +92,7 @@ E2D3のデータ可視化テンプレートは、GitHubのe2d3-contribレポジ�
 
 #### 左下の「Commit to (ブランチ名)」をクリック。（コミット）
 
-<p align="left"><img src="images/adding-with-GithubDesktop_09.png" width="200" /></p>
+<p align="left"><img src="images/adding-with-GithubDesktop_09.png" width="300" /></p>
 
 #### 右上の「publish」をクリック。（プッシュ）
 
