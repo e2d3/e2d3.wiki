@@ -80,7 +80,7 @@ E2D3のデータ可視化テンプレートは、GitHubのe2d3-contribレポジ�
 
 #### 「e2d3-contrib」フォルダ内のファイルの更新作業をする。
 
-新しい可視化テンプレートを作成する場合は，既存のテンプレートをコピーするところから始めても良いと思います
+新しい可視化テンプレートを作成する場合は，既存のテンプレートをコピーするところから始めても良いと思います。
 
 その後、e2d3コマンドを使用して、ブラウザで確認しつつテンプレートを編集し、最終的には Excel 2013 もしくは Excel Online で、データの更新やウィンドウサイズの変更をしても問題ないことを確認してください。
 
@@ -90,21 +90,21 @@ E2D3のデータ可視化テンプレートは、GitHubのe2d3-contribレポジ�
 
 #### 左下の Summary、Description に、変更内容を記入。
 
+#### 左下の「Commit to (ブランチ名)」をクリック。（コミット）
+
 <p align="left"><img src="adding-with-GithubDesktop_09.png" width="600" /></p>
-
-#### 左下の「Commit to master」をクリック。（コミット）
-
-<p align="left"><img src="adding-with-GithubDesktop_10.png" width="600" /></p>
 
 #### 右上の「publish」をクリック。（プッシュ）
 
-<p align="left"><img src="adding-with-GithubDesktop_11.png" width="600" /></p>
+<p align="left"><img src="adding-with-GithubDesktop_10.png" width="600" /></p>
 
 #### 右上の「Pull Request」をクリック。
 
-<p align="left"><img src="adding-with-GithubDesktop_12.png" width="600" /></p>
+<p align="left"><img src="adding-with-GithubDesktop_11.png" width="600" /></p>
 
 #### 内容を確認した上で「Send Pull Request」をクリック。（プルリクエスト）
+
+<p align="left"><img src="adding-with-GithubDesktop_12.png" width="600" /></p>
 
 <p align="left"><img src="adding-with-GithubDesktop_13.png" width="600" /></p>
 
