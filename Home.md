@@ -32,3 +32,7 @@ You do not even need to use D3.js library, but instead you can use any of javasc
 This means, you can do so many things, not just drawing chart using D3.js. You can draw a 3D graphics using three.js. Even React.js works on it. Literally everything.
 
 Also as you might notice that you can also use it for non data visualization purpose. For example you can use it for machine learning and display the result to a web browser. You may also be interested in creating a game which uses a map data described in your Excel sheet.
+
+## Githubの使い方
+
+- [E2D3グラフの投稿ハンズオン資料](https://www.slideshare.net/junichiwatanuki/e2d3-56577896)
